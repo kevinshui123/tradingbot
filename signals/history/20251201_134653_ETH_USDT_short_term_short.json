@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-01T13:30:34.647494",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 2815.0,
+  "stop_loss": 2830.0,
+  "take_profit": 2800.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上连续的回调幅度较大，回调持续约5-8根K线，呈阶梯状下跌，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示明显的下降趋势，1H图呈现下降楔形结构，且15M图上连续阴线收盘在低位，每次反弹均被压制。\n\n3. 趋势强度：判断为强，因为K线气势强劲，连续大阴线收盘在低位，回调深度有限且快速反弹，多周期共振明显（4H、1H、15M均向下）。此外，成交量在下跌过程中逐步放大，显示卖方力量持续增强。\n\n4. K线架构：找到L2做空架构，即第二波反弹后的反转，两个相近高点分别位于$2850和$2845附近，形成清晰的双顶结构。信号K线在L2点下方，质量中等，实体较小但有长上影线，显示买方尝试反击但失败。\n\n5. Price Action模式：15M图上存在Inside Bar（Coiling=1, Grade=C），已向上突破，表明短期整理结束，趋势可能继续。5M图上也有Inside Bar（Grade=B），尚未突破，需等待确认。\n\n6. 形态逻辑验证：虽然形态评级不高，但我需要验证底层逻辑：\n",
+  "decision": {
+    "action": "short",
+    "entry_price": 2815.0,
+    "stop_loss": 2830.0,
+    "take_profit": 2800.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上连续的回调幅度较大，回调持续约5-8根K线，呈阶梯状下跌，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示明显的下降趋势，1H图呈现下降楔形结构，且15M图上连续阴线收盘在低位，每次反弹均被压制。\n\n3. 趋势强度：判断为强，因为K线气势强劲，连续大阴线收盘在低位，回调深度有限且快速反弹，多周期共振明显（4H、1H、15M均向下）。此外，成交量在下跌过程中逐步放大，显示卖方力量持续增强。\n\n4. K线架构：找到L2做空架构，即第二波反弹后的反转，两个相近高点分别位于$2850和$2845附近，形成清晰的双顶结构。信号K线在L2点下方，质量中等，实体较小但有长上影线，显示买方尝试反击但失败。\n\n5. Price Action模式：15M图上存在Inside Bar（Coiling=1, Grade=C），已向上突破，表明短期整理结束，趋势可能继续。5M图上也有Inside Bar（Grade=B），尚未突破，需等待确认。\n\n6. 形态逻辑验证：虽然形态评级不高，但我需要验证底层逻辑：\n"
+  },
+  "market_context": {
+    "symbol_price": 2815.0,
+    "symbol_change_24h": -0.0593
+  }
+}

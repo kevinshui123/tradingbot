@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-01T15:19:10.480284",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 126.5,
+  "stop_loss": 127.0,
+  "take_profit": 125.8,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅下降通道，因为观察到15M图中连续的下跌走势段，回调幅度大且持续时间长（5-15根K线），呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均呈现下降趋势，包括下降三角形形态，且15M图中连续的阴线收盘在低位，每次反弹均被压制。趋势强度判断为‘强’，因为K线实体较大，回调浅且迅速反弹，显示出空头主导的强势。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），第二个高点（L2）未能突破前高，形成双顶结构。信号K线在L2点附近，质量为中等，实体较小但有上影线，显示买方无力。\n\n3补充. Price Action模式：5M图显示Inside Bar（Coiling=1, Grade=C）已向下突破，提供短期确认。该Inside Bar位于L2架构下方，与趋势方向一致，增强做空信号。评级为C，但结合多周期验证，仍具交易价值。\n\n3补充. 形态逻辑验证：虽然形态评级为C，但我需要验证底层逻辑：\n- 成交量：在L2高点处出现放量阴线，表明卖压增强，支持空头力量。\n- K线质量：L2点K线实体小且带",
+  "decision": {
+    "action": "short",
+    "entry_price": 126.5,
+    "stop_loss": 127.0,
+    "take_profit": 125.8,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅下降通道，因为观察到15M图中连续的下跌走势段，回调幅度大且持续时间长（5-15根K线），呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均呈现下降趋势，包括下降三角形形态，且15M图中连续的阴线收盘在低位，每次反弹均被压制。趋势强度判断为‘强’，因为K线实体较大，回调浅且迅速反弹，显示出空头主导的强势。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），第二个高点（L2）未能突破前高，形成双顶结构。信号K线在L2点附近，质量为中等，实体较小但有上影线，显示买方无力。\n\n3补充. Price Action模式：5M图显示Inside Bar（Coiling=1, Grade=C）已向下突破，提供短期确认。该Inside Bar位于L2架构下方，与趋势方向一致，增强做空信号。评级为C，但结合多周期验证，仍具交易价值。\n\n3补充. 形态逻辑验证：虽然形态评级为C，但我需要验证底层逻辑：\n- 成交量：在L2高点处出现放量阴线，表明卖压增强，支持空头力量。\n- K线质量：L2点K线实体小且带"
+  },
+  "market_context": {
+    "symbol_price": 126.5,
+    "symbol_change_24h": -0.0724
+  }
+}

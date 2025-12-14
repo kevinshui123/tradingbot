@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T20:45:31.288706",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 132.9,
+  "stop_loss": 133.5,
+  "take_profit": 132.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上出现了明显的L2做空架构，回调幅度较大，持续约5-6根K线，符合宽幅通道的定义。\n\n2. 始终方向：市场是Always In Short，证据是1H图显示下降楔形，且15M图连续多个反弹高点被压制，形成L1和L2架构，表明卖方占据主导地位。趋势强度判断为‘强’，因为每次反弹都被快速打压，K线实体小、上影线长，显示卖方力量强劲。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点，分别出现在$133.00和$133.10附近，信号K线在$133.10处，质量中等，因实体较小但上影线明显。\n\n3补充. Price Action模式（如果有）：\n   - Inside Bar在$133.00附近形成，Coiling=1，Grade=B，未突破，表明市场在整理。\n   - Fakey Pattern为bullish，Grade=B，但与整体趋势矛盾，应视为假信号。\n   - 与趋势强度的关系：Inside Bar未突破，支持继续下行。\n   - 与位置的关系：Inside Bar位于L2架构附近，进一步确认卖方控制。\n   - 收盘时间",
+  "decision": {
+    "action": "short",
+    "entry_price": 132.9,
+    "stop_loss": 133.5,
+    "take_profit": 132.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上出现了明显的L2做空架构，回调幅度较大，持续约5-6根K线，符合宽幅通道的定义。\n\n2. 始终方向：市场是Always In Short，证据是1H图显示下降楔形，且15M图连续多个反弹高点被压制，形成L1和L2架构，表明卖方占据主导地位。趋势强度判断为‘强’，因为每次反弹都被快速打压，K线实体小、上影线长，显示卖方力量强劲。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点，分别出现在$133.00和$133.10附近，信号K线在$133.10处，质量中等，因实体较小但上影线明显。\n\n3补充. Price Action模式（如果有）：\n   - Inside Bar在$133.00附近形成，Coiling=1，Grade=B，未突破，表明市场在整理。\n   - Fakey Pattern为bullish，Grade=B，但与整体趋势矛盾，应视为假信号。\n   - 与趋势强度的关系：Inside Bar未突破，支持继续下行。\n   - 与位置的关系：Inside Bar位于L2架构附近，进一步确认卖方控制。\n   - 收盘时间"
+  },
+  "market_context": {
+    "symbol_price": 132.9,
+    "symbol_change_24h": -0.0296
+  }
+}

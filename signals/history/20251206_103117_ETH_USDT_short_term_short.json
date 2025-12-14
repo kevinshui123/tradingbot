@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T09:49:41.554316",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 3022.85,
+  "stop_loss": 3030.0,
+  "take_profit": 3000.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌走势段，中间有两次反弹形成L1和L2高点，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是1H和4H图均显示持续下跌，且15M图上每次反弹都被压制，形成L1和L2架构，表明空头主导。\n\n3. 趋势强度：判断为‘强’，因为4H和1H图上连续大阴线收盘在低位，且反弹幅度有限，显示卖方力量强劲。15M图上L2架构的形成也表明空头在关键点位的防守能力。\n\n3补充. Price Action模式：\n   - 15M图上存在L2做空架构，两个高点相近，第二个高点带有长上影线，质量中等，评级B。\n   - 5M图上Inside Bar Coiling=1, Grade=B，尚未突破，但处于L2架构下方，等待确认。\n   - 与趋势强度的关系：L2架构出现在强趋势中，属于顺势回调，符合TREND_PULLBACK逻辑。\n   - 与位置的关系：虽然价格在下1/3，但趋势强，位置影响减弱。\n   - 收盘时间考虑：接近收盘，但15M结构已确立，5M待确认。\n\n3补充. 形态逻辑验证：\n   虽然L2架构的信号K线质",
+  "decision": {
+    "action": "short",
+    "entry_price": 3022.85,
+    "stop_loss": 3030.0,
+    "take_profit": 3000.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌走势段，中间有两次反弹形成L1和L2高点，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是1H和4H图均显示持续下跌，且15M图上每次反弹都被压制，形成L1和L2架构，表明空头主导。\n\n3. 趋势强度：判断为‘强’，因为4H和1H图上连续大阴线收盘在低位，且反弹幅度有限，显示卖方力量强劲。15M图上L2架构的形成也表明空头在关键点位的防守能力。\n\n3补充. Price Action模式：\n   - 15M图上存在L2做空架构，两个高点相近，第二个高点带有长上影线，质量中等，评级B。\n   - 5M图上Inside Bar Coiling=1, Grade=B，尚未突破，但处于L2架构下方，等待确认。\n   - 与趋势强度的关系：L2架构出现在强趋势中，属于顺势回调，符合TREND_PULLBACK逻辑。\n   - 与位置的关系：虽然价格在下1/3，但趋势强，位置影响减弱。\n   - 收盘时间考虑：接近收盘，但15M结构已确立，5M待确认。\n\n3补充. 形态逻辑验证：\n   虽然L2架构的信号K线质"
+  },
+  "market_context": {
+    "symbol_price": 3022.85,
+    "symbol_change_24h": -0.0441
+  }
+}

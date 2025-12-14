@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T11:10:45.952108",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 6.05,
+  "stop_loss": 6.12,
+  "take_profit": 6.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上出现了明显的回调结构，价格在$6.05-$6.18之间震荡，形成多个高低点，且没有持续突破。这种结构符合Al Brooks定义的‘宽幅通道’，即回调幅度大、持续时间较长，呈阶梯状。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下行趋势，且15M图上的反弹未能突破前高，反而在L2高点处形成双顶结构。连续的阴线和反弹失败表明卖方占据主导地位。趋势强度判断为‘强’，因为4H图上的MA20持续下行，且1H图上的价格多次测试支撑后回落，显示出较强的惯性。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），分别位于$6.10和$6.12附近。这两个高点均未突破前高$6.18，且第二个高点出现长上影线，表明上方抛压明显。信号K线质量为中等，因为反弹K线实体较小，且多为十字星或小阳线，显示买方控盘能力较弱。\n\n3补充. Price Action模式（如果有）：\n   - Inside Bar在L2高点附近形成，Coiling=2，Grade=A，未突破。这表明市场在关键阻力位附近出现整理，可能",
+  "decision": {
+    "action": "short",
+    "entry_price": 6.05,
+    "stop_loss": 6.12,
+    "take_profit": 6.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上出现了明显的回调结构，价格在$6.05-$6.18之间震荡，形成多个高低点，且没有持续突破。这种结构符合Al Brooks定义的‘宽幅通道’，即回调幅度大、持续时间较长，呈阶梯状。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下行趋势，且15M图上的反弹未能突破前高，反而在L2高点处形成双顶结构。连续的阴线和反弹失败表明卖方占据主导地位。趋势强度判断为‘强’，因为4H图上的MA20持续下行，且1H图上的价格多次测试支撑后回落，显示出较强的惯性。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），分别位于$6.10和$6.12附近。这两个高点均未突破前高$6.18，且第二个高点出现长上影线，表明上方抛压明显。信号K线质量为中等，因为反弹K线实体较小，且多为十字星或小阳线，显示买方控盘能力较弱。\n\n3补充. Price Action模式（如果有）：\n   - Inside Bar在L2高点附近形成，Coiling=2，Grade=A，未突破。这表明市场在关键阻力位附近出现整理，可能"
+  },
+  "market_context": {
+    "symbol_price": 6.05,
+    "symbol_change_24h": -0.0066
+  }
+}

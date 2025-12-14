@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T09:21:18.167685",
+  "action": "short",
+  "confidence": 0.75,
+  "entry_price": 5.67,
+  "stop_loss": 5.7,
+  "take_profit": 5.58,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的上下波动，回调幅度较大（约15%），且回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线，每次反弹都未能突破前高，且最近一次反弹在L2处被压制。趋势强度判断为‘强’，因为K线实体大、收盘位置低，且多次测试同一阻力位失败，显示出空方控盘能力强。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为第二个高点，形成有效阻力。信号K线在L2处出现长上影线，质量为中等，表明买方尝试推高但失败。\n\n3补充. Price Action模式：5M图上有一个Inside Bar（IB×1, Grade=C），已DOWN突破，表明短期空头力量增强。该模式与趋势强度一致，且位于L2架构附近，增强了做空信号的可信度。收盘时间考虑：当前5M和15M接近收盘，Inside Bar突破的有效性需下一根K线确认。\n\n3补充. 形态逻辑验证：虽然L2架构外观标准，但我需要验证底层逻辑：\n- 成交量：在L2反弹高点处缩量，说明买方缺乏持续动",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.67,
+    "stop_loss": 5.7,
+    "take_profit": 5.58,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.75,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的上下波动，回调幅度较大（约15%），且回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线，每次反弹都未能突破前高，且最近一次反弹在L2处被压制。趋势强度判断为‘强’，因为K线实体大、收盘位置低，且多次测试同一阻力位失败，显示出空方控盘能力强。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为第二个高点，形成有效阻力。信号K线在L2处出现长上影线，质量为中等，表明买方尝试推高但失败。\n\n3补充. Price Action模式：5M图上有一个Inside Bar（IB×1, Grade=C），已DOWN突破，表明短期空头力量增强。该模式与趋势强度一致，且位于L2架构附近，增强了做空信号的可信度。收盘时间考虑：当前5M和15M接近收盘，Inside Bar突破的有效性需下一根K线确认。\n\n3补充. 形态逻辑验证：虽然L2架构外观标准，但我需要验证底层逻辑：\n- 成交量：在L2反弹高点处缩量，说明买方缺乏持续动"
+  },
+  "market_context": {
+    "symbol_price": 5.67,
+    "symbol_change_24h": -0.012199999999999999
+  }
+}

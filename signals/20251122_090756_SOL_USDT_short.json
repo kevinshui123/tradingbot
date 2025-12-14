@@ -1,0 +1,665 @@
+{
+  "symbol": "SOL/USDT",
+  "timestamp": "2025-11-22T09:07:56.042918",
+  "decision": {
+    "action": "short",
+    "entry_price": 128.79,
+    "stop_loss": 132.0,
+    "take_profit": 122.0,
+    "position_size": 0.03,
+    "leverage": 15,
+    "confidence": 0.888,
+    "strategy_used": "smc_hybrid",
+    "trading_strategy": "smc_hybrid",
+    "expected_duration": "4h",
+    "reasoning": "【策略】Hybrid (强趋势)\n【风险收益比】1:2.1\n\n【策略选择】选择Order Block策略，因为V5-V7评分系统显示做空信号质量较高，且当前处于明确的下跌趋势中，适合利用订单块进行反弹做空。\n\n【多周期趋势】1h周期下跌-7.79%，4h周期下跌-8.93%，主趋势明确向下。虽然8h和5m有轻微反弹，但更高周期的下跌趋势占据主导地位，V5开仓条件评分62.6分通过验证。\n\n【Delta订单流】三周期Delta同向显示卖压占优：5m(-545.61)、15m(-545.61)、1h(-545.61)，CVD累积-545.61呈熊市趋势，买卖比率0.54显示卖盘明显强势，Delta信号STRONG_SELL置信度94%。\n\n【订单簿流动性】买卖比率0.81显示轻微卖压优势，订单簿深度均衡但上方5个卖单墙形成阻力，下方5个买单墙提供支撑但力度有限。\n\n【Smart Money】SMC结构显示熊OB强度0.50，市场结构LH/LL（更低高点和更低低点），与当前下跌趋势对齐，V5评分中SMC维度获得75分。\n\n【期货市场】资金费率-0.0001%接近中性，持仓量324.8M USD显示市场活跃，但无明显极端情绪，整体中性偏空。\n\n【技术指标】ADX=46.5显示强趋势，MACD柱状图0.6492但处于下跌趋势中，RSI 48.35中性区域，Stochastic金叉但整体技术面支持下跌延续。\n\n【综合结论】基于强劲的Delta卖压、明确的下跌趋势、SMC结构对齐，建议做空操作。风险在于短期5m反弹可能延续，但整体趋势向下概率较大。",
+    "strategy_details": {
+      "strategy_type": "smc_hybrid",
+      "opening_score": 69.80824895834276,
+      "v7_entry_timing_score": 64.7,
+      "v7_entry_timing_details": {
+        "score": 64.7,
+        "details": {
+          "价格回调确认": {
+            "score": 50,
+            "reason": "数据不足"
+          },
+          "Delta实时验证": {
+            "score": 100,
+            "reason": "Delta完美对齐(卖压)"
+          },
+          "订单簿瞬时状态": {
+            "score": 55,
+            "reason": "上方5个卖单墙, 下方5个买单墙(支撑强)"
+          },
+          "K线形态确认": {
+            "score": 70,
+            "reason": "数据不足，默认70分"
+          },
+          "波动率检测": {
+            "score": 100,
+            "reason": "无ATR数据，默认通过"
+          },
+          "流动性验证": {
+            "score": 80,
+            "reason": "流动性良好"
+          },
+          "时间窗口过滤": {
+            "score": 100,
+            "reason": "时间窗口正常"
+          },
+          "反弹耗尽检测": {
+            "score": 50,
+            "reason": "数据不足"
+          },
+          "历史OB位确认": {
+            "score": 50,
+            "reason": "无OB数据"
+          }
+        },
+        "weights": {
+          "价格回调确认": 0.25,
+          "K线形态确认": 0.15,
+          "Delta实时验证": 0.15,
+          "订单簿瞬时状态": 0.12,
+          "反弹耗尽检测": 0.15,
+          "历史OB位确认": 0.1,
+          "波动率检测": 0.05,
+          "流动性验证": 0.02,
+          "时间窗口过滤": 0.01
+        },
+        "pass": false
+      },
+      "trend_strength": "",
+      "multi_timeframe_structure": "",
+      "smc_entry": "",
+      "traditional_confirmation": "",
+      "btc_correlation": "",
+      "momentum": "",
+      "risk_reward": "",
+      "summary": "",
+      "risk_reward_ratio": "1:2.1",
+      "smc_data": {
+        "structures": {
+          "1d": {
+            "swing_highs": [],
+            "swing_lows": [],
+            "structure": "ranging",
+            "strength": 0.0,
+            "description": "数据不足以判断结构",
+            "bos": {
+              "bos_detected": false,
+              "bos_type": null,
+              "broken_level": null,
+              "significance": null
+            },
+            "choch": {
+              "choch_detected": false,
+              "choch_type": null,
+              "broken_level": null,
+              "confidence": 0
+            },
+            "bullish_score": 0.0,
+            "bearish_score": 0.0
+          },
+          "4h": {
+            "swing_highs": [
+              {
+                "index": 8,
+                "price": 143.32,
+                "time": "2025-11-17T12:00:00"
+              },
+              {
+                "index": 17,
+                "price": 142.83,
+                "time": "2025-11-19T00:00:00"
+              },
+              {
+                "index": 24,
+                "price": 144.8,
+                "time": "2025-11-20T04:00:00"
+              }
+            ],
+            "swing_lows": [
+              {
+                "index": 3,
+                "price": 134.42,
+                "time": "2025-11-16T16:00:00"
+              },
+              {
+                "index": 10,
+                "price": 128.81,
+                "time": "2025-11-17T20:00:00"
+              },
+              {
+                "index": 21,
+                "price": 130.55,
+                "time": "2025-11-19T16:00:00"
+              },
+              {
+                "index": 30,
+                "price": 121.35,
+                "time": "2025-11-21T04:00:00"
+              }
+            ],
+            "structure": "ranging",
+            "strength": 0.5,
+            "description": "盘整结构 - 无明确趋势",
+            "bos": {
+              "bos_detected": false,
+              "bos_type": null,
+              "broken_level": null,
+              "significance": null
+            },
+            "choch": {
+              "choch_detected": false,
+              "choch_type": null,
+              "broken_level": null,
+              "confidence": 0
+            },
+            "bullish_score": 0.5,
+            "bearish_score": 0.5
+          },
+          "1h": {
+            "swing_highs": [
+              {
+                "index": 3,
+                "price": 144.8,
+                "time": "2025-11-20T05:00:00"
+              },
+              {
+                "index": 11,
+                "price": 143.44,
+                "time": "2025-11-20T13:00:00"
+              },
+              {
+                "index": 20,
+                "price": 136.66,
+                "time": "2025-11-20T22:00:00"
+              },
+              {
+                "index": 39,
+                "price": 130.61,
+                "time": "2025-11-21T17:00:00"
+              }
+            ],
+            "swing_lows": [
+              {
+                "index": 15,
+                "price": 131.15,
+                "time": "2025-11-20T17:00:00"
+              },
+              {
+                "index": 29,
+                "price": 121.35,
+                "time": "2025-11-21T07:00:00"
+              },
+              {
+                "index": 34,
+                "price": 121.61,
+                "time": "2025-11-21T12:00:00"
+              },
+              {
+                "index": 38,
+                "price": 123.59,
+                "time": "2025-11-21T16:00:00"
+              }
+            ],
+            "structure": "ranging",
+            "strength": 0.5,
+            "description": "盘整结构 - 无明确趋势",
+            "bos": {
+              "bos_detected": false,
+              "bos_type": null,
+              "broken_level": null,
+              "significance": null
+            },
+            "choch": {
+              "choch_detected": false,
+              "choch_type": null,
+              "broken_level": null,
+              "confidence": 0
+            },
+            "bullish_score": 0.5,
+            "bearish_score": 0.5
+          },
+          "15m": {
+            "swing_highs": [
+              {
+                "index": 9,
+                "price": 133.67,
+                "time": "2025-11-21T03:30:00"
+              },
+              {
+                "index": 54,
+                "price": 129.58,
+                "time": "2025-11-21T14:45:00"
+              },
+              {
+                "index": 65,
+                "price": 130.61,
+                "time": "2025-11-21T17:30:00"
+              },
+              {
+                "index": 70,
+                "price": 130.41,
+                "time": "2025-11-21T18:45:00"
+              },
+              {
+                "index": 83,
+                "price": 129.35,
+                "time": "2025-11-21T22:00:00"
+              },
+              {
+                "index": 91,
+                "price": 129.42,
+                "time": "2025-11-22T00:00:00"
+              }
+            ],
+            "swing_lows": [
+              {
+                "index": 6,
+                "price": 131.0,
+                "time": "2025-11-21T02:45:00"
+              },
+              {
+                "index": 13,
+                "price": 130.48,
+                "time": "2025-11-21T04:30:00"
+              },
+              {
+                "index": 25,
+                "price": 121.35,
+                "time": "2025-11-21T07:30:00"
+              },
+              {
+                "index": 44,
+                "price": 121.61,
+                "time": "2025-11-21T12:15:00"
+              },
+              {
+                "index": 52,
+                "price": 126.21,
+                "time": "2025-11-21T14:15:00"
+              },
+              {
+                "index": 60,
+                "price": 123.59,
+                "time": "2025-11-21T16:15:00"
+              },
+              {
+                "index": 68,
+                "price": 126.53,
+                "time": "2025-11-21T18:15:00"
+              },
+              {
+                "index": 77,
+                "price": 125.99,
+                "time": "2025-11-21T20:30:00"
+              },
+              {
+                "index": 87,
+                "price": 125.12,
+                "time": "2025-11-21T23:00:00"
+              },
+              {
+                "index": 92,
+                "price": 127.99,
+                "time": "2025-11-22T00:15:00"
+              }
+            ],
+            "structure": "ranging",
+            "strength": 0.5,
+            "description": "盘整结构 - 无明确趋势",
+            "bos": {
+              "bos_detected": false,
+              "bos_type": null,
+              "broken_level": null,
+              "significance": null
+            },
+            "choch": {
+              "choch_detected": false,
+              "choch_type": null,
+              "broken_level": null,
+              "confidence": 0
+            },
+            "bullish_score": 0.5,
+            "bearish_score": 0.5
+          },
+          "5m": {
+            "swing_highs": [
+              {
+                "index": 8,
+                "price": 128.31,
+                "time": "2025-11-21T13:50:00"
+              },
+              {
+                "index": 20,
+                "price": 129.58,
+                "time": "2025-11-21T14:50:00"
+              },
+              {
+                "index": 27,
+                "price": 127.88,
+                "time": "2025-11-21T15:25:00"
+              },
+              {
+                "index": 53,
+                "price": 130.61,
+                "time": "2025-11-21T17:35:00"
+              },
+              {
+                "index": 67,
+                "price": 130.41,
+                "time": "2025-11-21T18:45:00"
+              },
+              {
+                "index": 74,
+                "price": 129.88,
+                "time": "2025-11-21T19:20:00"
+              },
+              {
+                "index": 82,
+                "price": 128.5,
+                "time": "2025-11-21T20:00:00"
+              },
+              {
+                "index": 92,
+                "price": 127.95,
+                "time": "2025-11-21T20:50:00"
+              },
+              {
+                "index": 102,
+                "price": 129.31,
+                "time": "2025-11-21T21:40:00"
+              },
+              {
+                "index": 106,
+                "price": 129.35,
+                "time": "2025-11-21T22:00:00"
+              },
+              {
+                "index": 132,
+                "price": 129.42,
+                "time": "2025-11-22T00:10:00"
+              },
+              {
+                "index": 137,
+                "price": 129.1,
+                "time": "2025-11-22T00:35:00"
+              }
+            ],
+            "swing_lows": [
+              {
+                "index": 15,
+                "price": 126.21,
+                "time": "2025-11-21T14:25:00"
+              },
+              {
+                "index": 37,
+                "price": 123.59,
+                "time": "2025-11-21T16:15:00"
+              },
+              {
+                "index": 61,
+                "price": 126.53,
+                "time": "2025-11-21T18:15:00"
+              },
+              {
+                "index": 73,
+                "price": 128.72,
+                "time": "2025-11-21T19:15:00"
+              },
+              {
+                "index": 88,
+                "price": 125.99,
+                "time": "2025-11-21T20:30:00"
+              },
+              {
+                "index": 94,
+                "price": 126.69,
+                "time": "2025-11-21T21:00:00"
+              },
+              {
+                "index": 105,
+                "price": 128.7,
+                "time": "2025-11-21T21:55:00"
+              },
+              {
+                "index": 119,
+                "price": 125.12,
+                "time": "2025-11-21T23:05:00"
+              },
+              {
+                "index": 135,
+                "price": 127.99,
+                "time": "2025-11-22T00:25:00"
+              },
+              {
+                "index": 140,
+                "price": 128.29,
+                "time": "2025-11-22T00:50:00"
+              }
+            ],
+            "structure": "bullish",
+            "strength": 0.75,
+            "description": "上涨结构（HH+HL）- 强度75.0%",
+            "bos": {
+              "bos_detected": false,
+              "bos_type": null,
+              "broken_level": null,
+              "significance": null
+            },
+            "choch": {
+              "choch_detected": false,
+              "choch_type": null,
+              "broken_level": null,
+              "confidence": 0
+            },
+            "bullish_score": 0.75,
+            "bearish_score": 0.25
+          }
+        },
+        "order_blocks": {
+          "bullish": [
+            {
+              "price_low": 125.14,
+              "price_high": 126.28,
+              "price_50": 125.71000000000001,
+              "time": "2025-11-21T16:40:00",
+              "strength": "medium",
+              "quality": "tested",
+              "subsequent_candles": 5,
+              "avg_move": 0.7
+            },
+            {
+              "price_low": 126.53,
+              "price_high": 127.25,
+              "price_50": 126.89,
+              "time": "2025-11-21T18:15:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 4,
+              "avg_move": 0.47
+            },
+            {
+              "price_low": 125.99,
+              "price_high": 126.53,
+              "price_50": 126.25999999999999,
+              "time": "2025-11-21T20:30:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.46
+            },
+            {
+              "price_low": 126.99,
+              "price_high": 127.73,
+              "price_50": 127.36,
+              "time": "2025-11-21T21:15:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.52
+            },
+            {
+              "price_low": 125.12,
+              "price_high": 125.8,
+              "price_50": 125.46000000000001,
+              "time": "2025-11-21T23:05:00",
+              "strength": "medium",
+              "quality": "tested",
+              "subsequent_candles": 4,
+              "avg_move": 0.53
+            }
+          ],
+          "bearish": [
+            {
+              "price_low": 124.27,
+              "price_high": 125.71,
+              "price_50": 124.99,
+              "time": "2025-11-21T16:05:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.48
+            },
+            {
+              "price_low": 129.73,
+              "price_high": 130.37,
+              "price_50": 130.05,
+              "time": "2025-11-21T17:45:00",
+              "strength": "medium",
+              "quality": "tested",
+              "subsequent_candles": 3,
+              "avg_move": 0.73
+            },
+            {
+              "price_low": 127.34,
+              "price_high": 128.14,
+              "price_50": 127.74,
+              "time": "2025-11-21T20:10:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.56
+            },
+            {
+              "price_low": 126.82,
+              "price_high": 127.26,
+              "price_50": 127.03999999999999,
+              "time": "2025-11-21T22:40:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.54
+            },
+            {
+              "price_low": 128.74,
+              "price_high": 129.42,
+              "price_50": 129.07999999999998,
+              "time": "2025-11-22T00:10:00",
+              "strength": "weak",
+              "quality": "tested",
+              "subsequent_candles": 2,
+              "avg_move": 0.34
+            }
+          ]
+        },
+        "fvgs": {
+          "s_grade": {
+            "bullish": [],
+            "bearish": []
+          },
+          "a_grade": {
+            "bullish": [],
+            "bearish": []
+          },
+          "b_grade": {
+            "bullish": [
+              {
+                "price_low": 125.8,
+                "price_high": 126.15,
+                "gap_size": 0.3500000000000085,
+                "gap_pct": 0.2782193958664615,
+                "time": "2025-11-21T23:10:00",
+                "filled": false,
+                "grade": "B"
+              },
+              {
+                "price_low": 126.21,
+                "price_high": 126.9,
+                "gap_size": 0.6900000000000119,
+                "gap_pct": 0.5467078678393249,
+                "time": "2025-11-21T23:15:00",
+                "filled": false,
+                "grade": "B"
+              },
+              {
+                "price_low": 126.98,
+                "price_high": 127.36,
+                "gap_size": 0.37999999999999545,
+                "gap_pct": 0.2992597259410895,
+                "time": "2025-11-21T23:20:00",
+                "filled": false,
+                "grade": "B"
+              },
+              {
+                "price_low": 128.66,
+                "price_high": 128.73,
+                "gap_size": 0.06999999999999318,
+                "gap_pct": 0.0544069640913984,
+                "time": "2025-11-22T01:00:00",
+                "filled": false,
+                "grade": "B"
+              }
+            ],
+            "bearish": [
+              {
+                "price_low": 132.17,
+                "price_high": 132.5,
+                "gap_size": 0.3300000000000125,
+                "gap_pct": 0.24905660377359434,
+                "time": "2025-11-21T05:30:00",
+                "filled": false,
+                "grade": "B"
+              }
+            ]
+          }
+        },
+        "premium_discount": {
+          "premium_zone": [
+            127.92836000000001,
+            130.61
+          ],
+          "equilibrium": 127.10000000000001,
+          "discount_zone": [
+            123.59,
+            126.27164
+          ],
+          "current_position": "premium",
+          "current_level": 74.0740740740738,
+          "fib_levels": {
+            "100": 130.61,
+            "61.8": 127.92836000000001,
+            "50": 127.10000000000001,
+            "38.2": 126.27164,
+            "0": 123.59
+          }
+        }
+      }
+    }
+  },
+  "debate": {
+    "bullish_score": 0,
+    "bearish_score": 73,
+    "conclusion": "SHORT",
+    "debate_confidence": 0.88
+  },
+  "market_context": {
+    "btc_price": 0,
+    "eth_price": 0,
+    "symbol_price": 128.79,
+    "symbol_change_24h": -0.0446
+  }
+}

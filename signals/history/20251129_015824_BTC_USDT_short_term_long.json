@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T01:01:59.737235",
+  "action": "long",
+  "confidence": 0.85,
+  "entry_price": 90940.5,
+  "stop_loss": 90500,
+  "take_profit": 93079,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上连续上涨走势，回调幅度较大但未跌破前低，形成H2架构。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图连续大阳线收盘在高位，每次空头反转都失败。趋势强度判断为‘强’，因为K线气势强，回调浅尝辄止，多周期共振。\n\n3. K线架构：找到H2做多架构，两个低点分别在$90654.60和$90940.50附近，形成有效支撑。信号K线在H2点上方，质量中等，但形态完整。\n\n3补充. Price Action模式：\n   - Inside Bar在$90940.50附近向上突破，评级C，质量中等，与趋势强度关系良好，符合顺势回调逻辑。\n   - Outside Bar为bearish，但出现在H2架构之后，属于短期噪音，不影响整体趋势。\n   - 收盘时间考虑：当前K线接近收盘，但形态已基本确认，可等待下一根K线确认。\n\n3补充. 形态逻辑验证：\n   虽然形态为H2，但我需要验证底层逻辑：\n   - 成交量：在H2点处未显著放大，但反转K线出现温和放量，表明买方开始介入。\n   - K线质量",
+  "decision": {
+    "action": "long",
+    "entry_price": 90940.5,
+    "stop_loss": 90500,
+    "take_profit": 93079,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上连续上涨走势，回调幅度较大但未跌破前低，形成H2架构。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图连续大阳线收盘在高位，每次空头反转都失败。趋势强度判断为‘强’，因为K线气势强，回调浅尝辄止，多周期共振。\n\n3. K线架构：找到H2做多架构，两个低点分别在$90654.60和$90940.50附近，形成有效支撑。信号K线在H2点上方，质量中等，但形态完整。\n\n3补充. Price Action模式：\n   - Inside Bar在$90940.50附近向上突破，评级C，质量中等，与趋势强度关系良好，符合顺势回调逻辑。\n   - Outside Bar为bearish，但出现在H2架构之后，属于短期噪音，不影响整体趋势。\n   - 收盘时间考虑：当前K线接近收盘，但形态已基本确认，可等待下一根K线确认。\n\n3补充. 形态逻辑验证：\n   虽然形态为H2，但我需要验证底层逻辑：\n   - 成交量：在H2点处未显著放大，但反转K线出现温和放量，表明买方开始介入。\n   - K线质量"
+  },
+  "market_context": {
+    "symbol_price": 90940.5,
+    "symbol_change_24h": -0.0058
+  }
+}

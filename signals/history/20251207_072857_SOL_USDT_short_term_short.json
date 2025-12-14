@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T06:13:08.114440",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 132.0,
+  "stop_loss": 132.4,
+  "take_profit": 131.4,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前处于宽幅通道阶段，观察到15M图中连续多个K线围绕$132.00-$134.00区间波动，但整体重心不断下移，形成典型的宽幅下降通道。\n\n2. 始终方向：市场为Always In Short，证据来自1H图中的下降楔形形态，以及4H图中MA20持续下行，且价格多次测试并跌破前低。最近一次反弹未能突破$133.00阻力位，反而在$133.00附近形成双顶结构，进一步验证了‘始终看跌’的方向。\n\n3. 趋势强度：判断为‘强’，因为1H和4H的下跌动能持续，没有出现明显的衰竭迹象。尽管15M图中出现小幅反弹，但反弹幅度有限，且成交量萎缩，说明卖方仍占主导地位。多周期共振增强了趋势的可信度。\n\n3补充. Price Action模式：\n   - 15M图中出现Inside Bar（Coiling=1, Grade=C），已向下突破，表明空头重新控盘。\n   - 5M图中Inside Bar向上突破，但随后被快速打压，形成假突破，符合Al Brooks‘80%法则’中对假突破的预期。\n   - 两者关系：5M的假突破是15M主趋势中的短期噪音，不构成反转信号。\n   - 收盘",
+  "decision": {
+    "action": "short",
+    "entry_price": 132.0,
+    "stop_loss": 132.4,
+    "take_profit": 131.4,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前处于宽幅通道阶段，观察到15M图中连续多个K线围绕$132.00-$134.00区间波动，但整体重心不断下移，形成典型的宽幅下降通道。\n\n2. 始终方向：市场为Always In Short，证据来自1H图中的下降楔形形态，以及4H图中MA20持续下行，且价格多次测试并跌破前低。最近一次反弹未能突破$133.00阻力位，反而在$133.00附近形成双顶结构，进一步验证了‘始终看跌’的方向。\n\n3. 趋势强度：判断为‘强’，因为1H和4H的下跌动能持续，没有出现明显的衰竭迹象。尽管15M图中出现小幅反弹，但反弹幅度有限，且成交量萎缩，说明卖方仍占主导地位。多周期共振增强了趋势的可信度。\n\n3补充. Price Action模式：\n   - 15M图中出现Inside Bar（Coiling=1, Grade=C），已向下突破，表明空头重新控盘。\n   - 5M图中Inside Bar向上突破，但随后被快速打压，形成假突破，符合Al Brooks‘80%法则’中对假突破的预期。\n   - 两者关系：5M的假突破是15M主趋势中的短期噪音，不构成反转信号。\n   - 收盘"
+  },
+  "market_context": {
+    "symbol_price": 132.0,
+    "symbol_change_24h": -0.0017000000000000001
+  }
+}

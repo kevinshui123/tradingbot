@@ -1,0 +1,93 @@
+# Multi-Agent Trading System Configuration
+
+# 数据采集Agent配置
+data_collector:
+  enabled: true
+  has_main_loop: true  # 确保主循环运行
+  update_interval: 5  # 数据采集间隔（秒） - 快速更新以支持实时UI
+  log_level: "INFO"  # 日志级别
+  
+# 技术分析Agent配置
+technical_analyst:
+  enabled: true
+  update_interval: 60  # 🔥 每60秒分析一次（平衡分析速度和频率）
+  auto_analyze: false  # 是否自动分析每次数据更新
+  indicators:
+    - RSI
+    - MACD
+    - EMA
+    - Bollinger_Bands
+    - ATR
+  weights:
+    trend: 0.4
+    momentum: 0.3
+    volatility: 0.3
+  recommendation_threshold: 50  # 评分阈值
+
+# 订单簿分析Agent配置
+orderbook_analyst:
+  enabled: true
+  update_interval: 30  # 🔥 每30秒分析一次（减轻压力）
+  auto_analyze: false
+  depth_levels: 50  # 订单簿深度
+  whale_threshold: 100  # 巨鲸订单阈值（BTC等值）
+  recommendation_threshold: 30  # 评分阈值
+
+# 🐂 看涨研究员Agent配置
+bullish_researcher:
+  enabled: false  # 🔥 禁用看涨研究员
+  update_interval: 60  # 🔥 每60秒生成看涨报告（与TechnicalAnalyst同步）
+  min_score: 30  # 最低评分阈值
+
+# 🐻 看跌研究员Agent配置  
+bearish_researcher:
+  enabled: false  # 🔥 禁用看跌研究员
+  update_interval: 60  # 🔥 每60秒生成看跌报告（与TechnicalAnalyst同步）
+  min_score: 30  # 最低评分阈值
+
+# 辩论协调Agent配置（信号生成）
+debate_coordinator:
+  enabled: true
+  update_interval: 10  # 🔥 每10秒检查一次（避免频繁检查）
+  min_confidence: 0.65  # 最低置信度阈值
+  signal_cooldown: 0  # 🔥 信号冷却时间已禁用（设为0秒，不限制频率）
+  analysis_timeout: 30  # 分析超时时间（秒）
+
+# 风险管理Agent配置（持仓监控）
+risk_manager:
+  enabled: true
+  update_interval: 60  # 🔥 持仓监控每60秒一次
+  review_interval: 60  # 强制审查间隔
+  max_position_size: 0.05  # 最大单仓位5%
+  max_daily_loss: 0.05  # 最大日亏损5%
+  max_drawdown: 0.10  # 最大回撤10%
+  stop_loss_pct: 0.03  # 默认止损3%
+
+# 监督Agent配置
+supervisor:
+  enabled: true
+  update_interval: 10  # 健康检查间隔（秒）
+  heartbeat_timeout: 60  # 心跳超时时间
+  max_error_rate: 0.5  # 最大错误率
+
+# 消息总线配置
+message_bus:
+  type: "memory"  # "memory" 或 "redis"
+  redis_host: "localhost"
+  redis_port: 6379
+  redis_db: 0
+  queue_max_size: 10000
+
+# 日志配置
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s | %(name)s | %(levelname)s | %(message)s"
+  file: "logs/agent_system.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5
+
+# 系统配置
+system:
+  shutdown_timeout: 30  # 关闭超时时间（秒）
+  startup_wait: 5  # 启动等待时间（秒）
+

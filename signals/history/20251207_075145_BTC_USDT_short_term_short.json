@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T05:04:04.041871",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 89526.0,
+  "stop_loss": 89650,
+  "take_profit": 89200,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图连续下跌后出现两次反弹高点（L1/L2），形成典型的L2做空架构，回调幅度适中，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均呈现下降趋势，1H图中已形成下降三角形，15M图连续阴线收盘于低位，多次反弹均被压制，显示空头主导。趋势强度判断为‘强’，因为K线实体大、收盘位置强、回调快速，且多周期共振。\n\n3. K线架构：找到L2做空架构，即第二波反弹后的反转。L2点位于$89600附近，由两根相近高点构成，第二个高点带长上影线，显示买方无力，后续阴线确认反转，信号K线质量中等偏上。\n\n3补充. Price Action模式：5M图出现Inside Bar（IB×1 (B)），Coiling=1，评级B，已向下突破，突破K线实体大、收盘于低位，质量较好。该模式与15M趋势一致，为顺势做空提供微观确认。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar已确认，形态有效，不影响交易。\n\n3补充. 形态逻辑验证：虽然L2架构未达到上1/3区域，但结合强趋势背景，位置重要性降低。成交量在L",
+  "decision": {
+    "action": "short",
+    "entry_price": 89526.0,
+    "stop_loss": 89650,
+    "take_profit": 89200,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图连续下跌后出现两次反弹高点（L1/L2），形成典型的L2做空架构，回调幅度适中，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均呈现下降趋势，1H图中已形成下降三角形，15M图连续阴线收盘于低位，多次反弹均被压制，显示空头主导。趋势强度判断为‘强’，因为K线实体大、收盘位置强、回调快速，且多周期共振。\n\n3. K线架构：找到L2做空架构，即第二波反弹后的反转。L2点位于$89600附近，由两根相近高点构成，第二个高点带长上影线，显示买方无力，后续阴线确认反转，信号K线质量中等偏上。\n\n3补充. Price Action模式：5M图出现Inside Bar（IB×1 (B)），Coiling=1，评级B，已向下突破，突破K线实体大、收盘于低位，质量较好。该模式与15M趋势一致，为顺势做空提供微观确认。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar已确认，形态有效，不影响交易。\n\n3补充. 形态逻辑验证：虽然L2架构未达到上1/3区域，但结合强趋势背景，位置重要性降低。成交量在L"
+  },
+  "market_context": {
+    "symbol_price": 89526.0,
+    "symbol_change_24h": 0.0016
+  }
+}

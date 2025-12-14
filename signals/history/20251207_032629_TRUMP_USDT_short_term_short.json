@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T03:15:17.697558",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 5.71,
+  "stop_loss": 5.75,
+  "take_profit": 5.68,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（约50%），回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下降趋势，且15M图中连续出现阴线，每次反弹都被压制，表明空头主导。趋势强度判断为‘强’，因为K线实体大、收盘位置低，且成交量在关键点位放大，显示卖方力量充足。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点，第二个高点（L2）的K线实体小，收盘偏下，随后出现大阴线，表明卖方控盘。信号K线质量为中等，因实体较大但未完全吞噬前一根阳线。\n\n3补充. Price Action模式：\n   - Inside Bar在15M图上已UP突破，但未形成新的趋势，反而在L2点位形成反转。\n   - 与趋势强度的关系：Inside Bar的突破未改变趋势方向，反而为L2提供了确认信号。\n   - 与位置的关系：L2出现在下1/3区域，但趋势强度强，因此不构成反向信号。\n   - 收盘时间考虑：当前K线接近收盘，但L2架构已确认，不影响决策。\n\n3补充. 形态逻辑验证：\n   虽然",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.71,
+    "stop_loss": 5.75,
+    "take_profit": 5.68,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（约50%），回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下降趋势，且15M图中连续出现阴线，每次反弹都被压制，表明空头主导。趋势强度判断为‘强’，因为K线实体大、收盘位置低，且成交量在关键点位放大，显示卖方力量充足。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点，第二个高点（L2）的K线实体小，收盘偏下，随后出现大阴线，表明卖方控盘。信号K线质量为中等，因实体较大但未完全吞噬前一根阳线。\n\n3补充. Price Action模式：\n   - Inside Bar在15M图上已UP突破，但未形成新的趋势，反而在L2点位形成反转。\n   - 与趋势强度的关系：Inside Bar的突破未改变趋势方向，反而为L2提供了确认信号。\n   - 与位置的关系：L2出现在下1/3区域，但趋势强度强，因此不构成反向信号。\n   - 收盘时间考虑：当前K线接近收盘，但L2架构已确认，不影响决策。\n\n3补充. 形态逻辑验证：\n   虽然"
+  },
+  "market_context": {
+    "symbol_price": 5.71,
+    "symbol_change_24h": 0.0044
+  }
+}

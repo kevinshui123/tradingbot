@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-05T19:54:02.742305",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 5.87,
+  "stop_loss": 5.9,
+  "take_profit": 5.8,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上价格在$5.87至$6.10之间波动，回调幅度较大，且持续时间较长（约5-15根K线），K线重叠较多，呈阶梯状。2. 始终方向：市场是Always In Short，证据是4H和1H图均显示持续下跌，1H图还呈现下降楔形，表明空头主导。15M图上连续的阴线和回调失败也支持这一判断。趋势强度判断为‘强’，因为4H和1H的下跌动能充足，K线实体较大，且每次反弹均被压制。3. K线架构：找到L2做空架构，即两个相近高点分别在$5.90和$5.92，且价格在第二次测试后未能突破，形成双顶结构。信号K线在$5.92附近，质量中等，实体较小但收盘在高位，表明空头控盘。4. Price Action模式：15M图上有一个Inside Bar（IB×1 (C)），评级为C，未突破，显示整理状态；5M图上也有一个Inside Bar（IB×1 (B)），评级为B，同样未突破，进一步验证了短期整理。这两个Inside Bar均位于关键阻力位附近，与趋势强度和位置相匹配。5. 形态逻辑验证：虽然Inside Bar评级不高，但其位于关键高点附近且未突破，说",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.87,
+    "stop_loss": 5.9,
+    "take_profit": 5.8,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上价格在$5.87至$6.10之间波动，回调幅度较大，且持续时间较长（约5-15根K线），K线重叠较多，呈阶梯状。2. 始终方向：市场是Always In Short，证据是4H和1H图均显示持续下跌，1H图还呈现下降楔形，表明空头主导。15M图上连续的阴线和回调失败也支持这一判断。趋势强度判断为‘强’，因为4H和1H的下跌动能充足，K线实体较大，且每次反弹均被压制。3. K线架构：找到L2做空架构，即两个相近高点分别在$5.90和$5.92，且价格在第二次测试后未能突破，形成双顶结构。信号K线在$5.92附近，质量中等，实体较小但收盘在高位，表明空头控盘。4. Price Action模式：15M图上有一个Inside Bar（IB×1 (C)），评级为C，未突破，显示整理状态；5M图上也有一个Inside Bar（IB×1 (B)），评级为B，同样未突破，进一步验证了短期整理。这两个Inside Bar均位于关键阻力位附近，与趋势强度和位置相匹配。5. 形态逻辑验证：虽然Inside Bar评级不高，但其位于关键高点附近且未突破，说"
+  },
+  "market_context": {
+    "symbol_price": 5.87,
+    "symbol_change_24h": -0.024399999999999998
+  }
+}

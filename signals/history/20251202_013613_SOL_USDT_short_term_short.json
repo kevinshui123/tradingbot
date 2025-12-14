@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-02T01:22:02.877140",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 123.8,
+  "stop_loss": 124.5,
+  "take_profit": 122.5,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前处于宽幅下降通道，因为观察到15M图上连续的下跌走势段，每次反弹均未能突破前高，形成阶梯式下行结构。2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，且1H图中已形成下降楔形，表明空头主导。趋势强度判断为‘强’，因为近期下跌K线实体大、收盘在低位，且多次反弹均被压制。3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为第二个高点，信号K线为带长上影线的小实体阴线，质量中等。4. Price Action模式：15M图上标注有IB×1 (C)，表示一个Inside Bar，但尚未突破，目前处于整理阶段。该Inside Bar位于L2反弹高点附近，可能预示着进一步下跌。5. 形态逻辑验证：虽然L2架构的信号K线质量中等，但其出现在明确的下降趋势中，且4H/1H趋势一致，增强了可信度。成交量在L2高点处放大，显示卖压增强。位置方面，Price Position为5.7%，处于下1/3区域，虽偏低位，但趋势强度强，因此位置重要性降低。收盘时间方面，当前K线接近收盘，需等待下一根K线确认，但形态已基本成立。综合",
+  "decision": {
+    "action": "short",
+    "entry_price": 123.8,
+    "stop_loss": 124.5,
+    "take_profit": 122.5,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前处于宽幅下降通道，因为观察到15M图上连续的下跌走势段，每次反弹均未能突破前高，形成阶梯式下行结构。2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，且1H图中已形成下降楔形，表明空头主导。趋势强度判断为‘强’，因为近期下跌K线实体大、收盘在低位，且多次反弹均被压制。3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为第二个高点，信号K线为带长上影线的小实体阴线，质量中等。4. Price Action模式：15M图上标注有IB×1 (C)，表示一个Inside Bar，但尚未突破，目前处于整理阶段。该Inside Bar位于L2反弹高点附近，可能预示着进一步下跌。5. 形态逻辑验证：虽然L2架构的信号K线质量中等，但其出现在明确的下降趋势中，且4H/1H趋势一致，增强了可信度。成交量在L2高点处放大，显示卖压增强。位置方面，Price Position为5.7%，处于下1/3区域，虽偏低位，但趋势强度强，因此位置重要性降低。收盘时间方面，当前K线接近收盘，需等待下一根K线确认，但形态已基本成立。综合"
+  },
+  "market_context": {
+    "symbol_price": 123.8,
+    "symbol_change_24h": -0.107
+  }
+}

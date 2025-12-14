@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T21:34:04.433333",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 89600.0,
+  "stop_loss": 89800,
+  "take_profit": 89000,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High和Swing Low之间波动，回调幅度较大，持续时间较长，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H图显示为下降楔形，且15M图连续出现阴线，每次反弹均被压制。趋势强度判断为‘强’，因为K线实体较大，收盘位置偏低，且多次测试支撑位后未能有效反弹。3. K线架构：找到L2做空架构，两个高点分别在$89600和$89700附近，形成双顶形态。信号K线质量中等，第二根高点带有较长上影线，显示空头力量较强。4. Price Action模式：15M图上有Inside Bar（Coiling=1, Grade=B），未突破，表明市场处于整理阶段，等待方向选择。5M图也有Inside Bar，同样未突破，进一步确认整理状态。这些模式与趋势强度一致，表明市场在蓄势下行。5. 形态逻辑验证：虽然形态为L2架构，但我需要验证底层逻辑：- 成交量：回调阶段成交量萎缩，反弹阶段未见明显放量，说明买方未能有效承接。- K线质量：第二根高点K线实体较小，带有较长上影线，显示空头力量在高位的抵抗。- Cont",
+  "decision": {
+    "action": "short",
+    "entry_price": 89600.0,
+    "stop_loss": 89800,
+    "take_profit": 89000,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High和Swing Low之间波动，回调幅度较大，持续时间较长，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H图显示为下降楔形，且15M图连续出现阴线，每次反弹均被压制。趋势强度判断为‘强’，因为K线实体较大，收盘位置偏低，且多次测试支撑位后未能有效反弹。3. K线架构：找到L2做空架构，两个高点分别在$89600和$89700附近，形成双顶形态。信号K线质量中等，第二根高点带有较长上影线，显示空头力量较强。4. Price Action模式：15M图上有Inside Bar（Coiling=1, Grade=B），未突破，表明市场处于整理阶段，等待方向选择。5M图也有Inside Bar，同样未突破，进一步确认整理状态。这些模式与趋势强度一致，表明市场在蓄势下行。5. 形态逻辑验证：虽然形态为L2架构，但我需要验证底层逻辑：- 成交量：回调阶段成交量萎缩，反弹阶段未见明显放量，说明买方未能有效承接。- K线质量：第二根高点K线实体较小，带有较长上影线，显示空头力量在高位的抵抗。- Cont"
+  },
+  "market_context": {
+    "symbol_price": 89600.0,
+    "symbol_change_24h": -0.0126
+  }
+}

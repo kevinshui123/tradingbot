@@ -1,0 +1,1070 @@
+# ═══════════════════════════════════════════════════════════════
+# 短线策略决策框架配置 V2.0
+# 融入Price Action核心理念 + 智能冲突解决
+# ═══════════════════════════════════════════════════════════════
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🔥 核心理念：市场周期优先，位置决定一切
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+market_cycle_priority:
+  # 市场状态识别（最高优先级）
+  trending: 
+    weight: 0.7  # 趋势市场权重70%
+    characteristics:
+      - "连续同向K线>5"
+      - "ADX>30"
+      - "高低点递增/递减"
+  
+  ranging:
+    weight: 0.3  # 震荡市场权重30%（因为突破失败率70%）
+    characteristics:
+      - "ADX<25"
+      - "价格在区间内"
+      - "假突破频繁"
+  
+  # 🔥 位置极端性（Price Action核心）
+  position_extremes:
+    oversold_zone: 0.20  # <20%极端超卖
+    overbought_zone: 0.80  # >80%极端超买
+    neutral_zone: [0.35, 0.65]  # 35-65%中性区
+    
+    # 位置影响权重（不是死规则）
+    extreme_weight_boost: 0.30  # 极端位置额外权重
+    neutral_weight_penalty: -0.10  # 中性区减少权重
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 阶段0：情境识别（灵活化，非死板）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+regime_detection:
+  # 🔥 优先级调整：震荡优先（70%的时间）
+  # 优先级1：区间交易模式（震荡最常见）
+  range_trading:
+    enabled: true
+    priority: 1  # 最高优先级
+    max_adx: 25  # ADX<25
+    min_zone_strength: 0.4  # 降低门槛（原0.5）
+    # 新增：第二段陷阱识别
+    second_leg_trap: true  # 启用第二段陷阱
+    
+  # 优先级2：形态突破模式
+  pattern_breakout:
+    enabled: true
+    priority: 2
+    min_pattern_grade: 'B'  # 降低到B级（原A级）
+    require_grades: ['A+', 'A', 'B']  # 接受更多级别
+    # 🔥 新增：突破失败即机会
+    breakout_failure_is_opportunity: true
+  
+  # 优先级3：趋势跟随模式
+  trend_following:
+    enabled: true
+    priority: 3
+    min_clarity: 0.5  # 降低门槛（原0.6）
+    min_adx: 25  # 降低门槛（原30）
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 阶段1：智能否决规则（软否决，带权重）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+hard_veto:
+  # 🔥 改为软否决系统：不是直接拒绝，而是累积负权重
+  use_soft_veto: true  # 启用软否决（避免死板）
+  veto_threshold: -0.6  # 累积权重<-60%才真正否决
+  
+  # 否决1：假突破陷阱（灵活处理）
+  trap_detection:
+    enabled: true
+    # 不同级别不同处理
+    grade_weights:
+      F: -0.4  # F级扣40%权重（不是直接否决）
+      D: -0.2  # D级扣20%
+      C: -0.1  # C级扣10%
+    # 🔥 上下文修正（避免死板）
+    context_modifiers:
+      ranging_market: +0.3  # 震荡市场F级反而加30%（反向机会）
+      extreme_position: +0.2  # 极端位置再加20%
+      trend_exhaustion: +0.25  # 趋势衰竭加25%
+    allow_reverse: true  # 允许反向交易
+  
+  # 否决2：短线反转与强趋势冲突（条件化）
+  reversal_conflict:
+    enabled: true
+    # 不是绝对否决，而是条件判断
+    conditions:
+      - reversal_confidence: 0.6  # 反转信号>60%
+        trend_clarity: 0.7  # 且趋势>70%
+        weight_penalty: -0.3  # 才扣30%
+      - reversal_confidence: 0.8  # 反转信号>80%
+        trend_clarity: 0.5  # 但趋势只有50%
+        weight_penalty: 0  # 不扣分（可能是转折点）
+  
+  # 否决3：PA信号（情境化解读）
+  pa_rejection:
+    enabled: true
+    # 🔥 PA信号的位置决定含义
+    position_based_interpretation:
+      # 折扣区的bearish PA = 恐慌抛售（反转信号）
+      discount_bearish:
+        position_max: 0.3  # <30%位置
+        pa_type: 'bearish'
+        action: 'reverse_to_long'  # 反而做多
+        weight_boost: 0.25  # 加25%权重
+      # 溢价区的bullish PA = 抢购高潮（反转信号）
+      premium_bullish:
+        position_min: 0.7  # >70%位置
+        pa_type: 'bullish'
+        action: 'reverse_to_short'  # 反而做空
+        weight_boost: 0.25
+  
+  # 否决4：成交量背离（动态解读）
+  volume_divergence:
+    enabled: true
+    # 🔥 成交量的趋势阶段决定含义
+    trend_phase_interpretation:
+      early_trend:  # 趋势初期
+        bars_max: 10  # <10根K线
+        divergence_meaning: 'weakness'  # 背离=弱势
+        weight_penalty: -0.2  # 扣20%
+      late_trend:  # 趋势末期
+        bars_min: 20  # >20根K线
+        divergence_meaning: 'climax'  # 背离=高潮
+        weight_boost: 0.3  # 加30%（反转机会）
+  
+  # 🆕 否决5：震荡中部检测（新增强化）
+  ranging_middle_check:
+    enabled: true
+    # 震荡市场中部是死亡区域
+    middle_zone:
+      range: [0.35, 0.65]  # 35-65%都是中部
+      in_ranging: 'force_hold'  # 震荡市中部强制观望
+      in_trending: 'warning'  # 趋势市中部警告
+    penalty: -0.4  # 扣40%权重
+    message: "震荡区间中部，风险最高区域"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 阶段2：三条决策路线（动态权重，非互斥）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+# 🔥 路线选择不是互斥的，而是权重叠加
+route_selection:
+  multi_route_enabled: true  # 允许多路线同时评估
+  weight_combination: 'adaptive'  # 自适应权重组合
+  conflict_resolution: 'weighted_average'  # 冲突时加权平均
+
+# 路线A：趋势跟随模式
+route_a_trend_following:
+  # 🔥 动态权重系统（根据市场状态调整）
+  dynamic_weights:
+    base:
+      trend_direction: 0.35  # 基础权重35%
+      follow_through: 0.25  # 🔥 新增：Follow Through确认（Price Action核心）
+      ict_ob: 0.15  # ICT OB
+      premium_discount: 0.10  # 位置权重提高
+      pa_confirmation: 0.10  # PA确认
+      pivot_points: 0.05  # Pivot降低权重
+    
+    # 市场状态调整乘数
+    market_modifiers:
+      strong_trend: 1.3  # 强趋势时trend权重×1.3
+      weak_trend: 0.8  # 弱趋势时trend权重×0.8
+      ranging: 0.5  # 震荡时trend权重×0.5
+  
+  # 🔥 Follow Through验证（新增）
+  follow_through:
+    min_bars: 2  # 至少2根同向K线
+    same_close_extreme: true  # 收在极端位置
+    no_reversal_allowed: false  # 允许小反弹（灵活）
+    confidence_per_bar: 0.1  # 每根同向K线+10%置信度
+  
+  thresholds:
+    min_trend_clarity: 0.45  # 降低门槛（原0.5）
+    # 🔥 位置阈值动态化
+    position_limits:
+      strong_trend:
+        max_premium_for_long: 0.85  # 强趋势可以在85%做多
+        min_discount_for_short: 0.15  # 强趋势可以在15%做空
+      weak_trend:
+        max_premium_for_long: 0.65  # 弱趋势65%就不做多了
+        min_discount_for_short: 0.35  # 弱趋势35%就不做空了
+  
+  # 🔥 情境化加成/惩罚
+  contextual_modifiers:
+    # 趋势阶段影响
+    early_trend_boost: 0.20  # 趋势初期+20%
+    late_trend_penalty: -0.15  # 趋势末期-15%（可能反转）
+    # 成交量确认
+    volume_expansion: 0.15  # 放量突破+15%
+    volume_contraction: -0.10  # 缩量-10%
+    # 重要低点（Price Action）
+    after_important_low: 0.20  # 强势突破后的低点+20%
+
+# 路线B：形态突破模式
+route_b_pattern_breakout:
+  # 🔥 宽通道突破失败策略（Price Action核心）
+  wide_channel_strategy:
+    enabled: true
+    failure_rate: 0.70  # 70%突破失败率
+    reversal_within_bars: 5  # 5根K线内反转
+    
+  # 动态权重（根据突破质量调整）
+  dynamic_weights:
+    high_quality_breakout:  # A+/A级
+      chart_pattern: 0.45
+      follow_through: 0.30  # 🔥 Follow Through最重要
+      volume_confirm: 0.15
+      mtf_confirm: 0.10
+    
+    low_quality_breakout:  # C/D/F级
+      chart_pattern: 0.20  # 形态权重降低
+      reversal_opportunity: 0.40  # 🔥 反向机会权重增加
+      position_extreme: 0.25  # 位置权重增加
+      volume_divergence: 0.15  # 量价背离权重
+  
+  # 🔥 突破质量的灵活处理（核心改进）
+  breakout_quality_handling:
+    # F级突破智能处理
+    f_grade_strategy:
+      default_action: 'evaluate_context'  # 不是直接拒绝
+      in_ranging_market: 'reverse_trade'  # 震荡市场反向
+      at_extreme_position: 'reverse_trade'  # 极端位置反向
+      with_follow_through: 'reject'  # 有跟随才真正拒绝
+      confidence_modifier: -0.3  # 基础扣30%
+    
+    # D级突破条件处理
+    d_grade_strategy:
+      with_volume_divergence: 'reverse_trade'  # 量价背离时反向
+      # at_support_resistance: 'hold'  # 🚫 支撑阻力位策略已移除
+      confidence_modifier: -0.15  # 基础扣15%
+    
+    # C级突破正常处理
+    c_grade_strategy:
+      needs_confirmation: true  # 需要额外确认
+      confidence_modifier: -0.05  # 轻微扣分
+  
+  # 🔥 反向交易条件（智能识别）
+  reversal_conditions:
+    # 条件组合，不是单一规则
+    combinations:
+      - name: "宽通道顶部失败"
+        pattern_direction: "long"
+        position_min: 0.70  # >70%
+        breakout_grade: ["D", "F"]
+        volume_ratio_max: 0.5  # 缩量
+        action: "short"
+        confidence: 0.65
+        
+      - name: "宽通道底部失败"
+        pattern_direction: "short"
+        position_max: 0.30  # <30%
+        breakout_grade: ["D", "F"]
+        volume_ratio_max: 0.5
+        action: "long"
+        confidence: 0.65
+        
+      - name: "震荡区间假突破"
+        market_structure: "ranging"
+        breakout_grade: ["C", "D", "F"]
+        follow_through_bars: 0  # 没有跟随
+        action: "reverse"
+        confidence: 0.60
+
+# 路线C：区间交易模式
+route_c_range_trading:
+  # 🔥 第二段陷阱策略（Price Action核心）
+  second_leg_trap:
+    enabled: true
+    identification:
+      leg1_min_bars: 3  # 第一段至少3根K线
+      pullback_min_bars: 2  # 回调至少2根
+      leg2_characteristics:
+        looks_scary: true  # 看起来很吓人
+        volume_spike: true  # 通常伴随爆量
+        continuous_bars: true  # 连续同向K线
+    trap_probability: 0.75  # 75%是陷阱
+    reverse_confidence: 0.70  # 反向交易置信度70%
+  
+  # 动态权重（震荡市场特殊处理）
+  dynamic_weights:
+    at_range_boundary:  # 在区间边界
+      position_importance: 0.50  # 位置最重要
+      second_leg_trap: 0.30  # 🔥 第二段陷阱权重
+      pa_signal: 0.15  # PA信号
+      volume_divergence: 0.05  # 量价背离
+    
+    in_range_middle:  # 在区间中部
+      position_importance: 0.20  # 位置不太重要
+      pattern_quality: 0.40  # 形态质量重要
+      follow_through: 0.30  # 跟随确认
+      volume_confirm: 0.10  # 成交量确认
+  
+  # 🔥 智能边界识别（不是死板的90%/10%）
+  dynamic_boundaries:
+    # 根据市场状态调整边界
+    strong_ranging:
+      top_boundary: [0.80, 1.0]  # 80-100%都算顶部
+      bottom_boundary: [0, 0.20]  # 0-20%都算底部
+    
+    weak_ranging:
+      top_boundary: [0.70, 0.90]  # 70-90%算顶部
+      bottom_boundary: [0.10, 0.30]  # 10-30%算底部
+    
+    # 边界交易规则
+    boundary_trading:
+      at_top:
+        primary_action: "short"
+        if_second_leg: "short_with_confidence"  # 第二段更确定
+        if_breakout_attempt: "wait_for_failure"  # 等突破失败
+      
+      at_bottom:
+        primary_action: "long"
+        if_second_leg: "long_with_confidence"
+        if_breakout_attempt: "wait_for_failure"
+  
+  # 🔥 震荡市场特殊规则
+  ranging_special_rules:
+    # 大阳线大阴线都是机会
+    strong_reversal_bars:
+      after_big_bullish: "prepare_short"  # 大阳线后准备做空
+      after_big_bearish: "prepare_long"  # 大阴线后准备做多
+      confidence_boost: 0.15  # 额外置信度
+    
+    # 假突破识别
+    false_breakout:
+      quick_reversal: true  # 快速反转
+      within_bars: 3  # 3根K线内
+      reverse_action: true  # 反向交易
+      confidence: 0.65  # 65%置信度
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 阶段3：智能冲突解决（权重系统，非绝对规则）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+conflict_resolution:
+  # 🔥 核心理念：冲突不是问题，是机会
+  conflict_philosophy: "conflicts_reveal_opportunities"
+  
+  # 冲突处理策略
+  resolution_strategy:
+    method: 'weighted_synthesis'  # 加权综合，不是简单选择
+    allow_paradox: true  # 允许矛盾存在（市场本身就矛盾）
+    use_context: true  # 根据上下文解决
+  
+  # 🔥 高潮与趋势冲突（Price Action核心）
+  climax_vs_trend:
+    enabled: true
+    # 趋势末期的强势 = 高潮
+    late_trend_strength:
+      trend_bars_min: 20  # 趋势>20根K线
+      extreme_move: true  # 极端移动
+      volume_spike: 2.5  # 爆量>2.5倍
+      interpretation: "climax_reversal"  # 解读为高潮反转
+      action: "prepare_reverse"  # 准备反向
+      confidence_boost: 0.30  # +30%置信度
+    
+    # 趋势初期的强势 = 真突破
+    early_trend_strength:
+      trend_bars_max: 10  # 趋势<10根K线
+      interpretation: "trend_continuation"  # 解读为趋势延续
+      action: "follow_trend"  # 顺势
+      confidence_boost: 0.20  # +20%置信度
+  
+  # 🔥 F级突破与形态冲突（核心改进）
+  f_grade_vs_pattern:
+    enabled: true
+    # 不是简单的"F级就拒绝"
+    contextual_handling:
+      # A+形态但F级突破
+      high_pattern_low_breakout:
+        market_ranging: "reverse_opportunity"  # 震荡=反向机会
+        market_trending: "wait_for_confirmation"  # 趋势=等确认
+        extreme_position: "high_probability_reverse"  # 极端位置=高概率反转
+      
+      # C形态且F级突破
+      low_pattern_low_breakout:
+        default: "reject"  # 默认拒绝
+        unless_extreme_position: true  # 除非在极端位置
+  
+  # 🔥 位置与方向冲突（灵活处理）
+  position_vs_direction:
+    enabled: true
+    # 不是死板的"溢价区不做多"
+    flexible_rules:
+      # 强趋势可以违背位置
+      strong_trend_override:
+        trend_strength_min: 0.7  # 趋势强度>70%
+        can_long_at_premium: 0.85  # 可以在85%做多
+        can_short_at_discount: 0.15  # 可以在15%做空
+      
+      # 震荡市场严格遵守位置
+      ranging_strict_position:
+        must_short_at_premium: 0.70  # >70%必须做空
+        must_long_at_discount: 0.30  # <30%必须做多
+      
+      # 转折点特殊处理
+      transition_point:
+        from_trending_to_ranging: "respect_position"  # 转为尊重位置
+        from_ranging_to_trending: "follow_breakout"  # 跟随突破
+  
+  # 🔥 成交量冲突（情境化解读）
+  volume_conflicts:
+    enabled: true
+    # 爆量的不同含义
+    high_volume_interpretation:
+      # at_support_resistance: "institutional_activity"  # 🚫 支撑阻力位策略已移除
+      after_long_trend: "climax_signal"  # 高潮信号
+      in_consolidation: "breakout_attempt"  # 突破尝试
+      
+    # 缩量的不同含义
+    low_volume_interpretation:
+      at_extreme_position: "exhaustion"  # 衰竭
+      in_trend: "pullback"  # 回调
+      after_spike: "consolidation"  # 盘整
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 置信度分层解释（明确含义）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+confidence_interpretation:
+  # 置信度不是成功概率，而是"条件满足度"
+  layers:
+    90_100:
+      range: [0.90, 1.00]
+      meaning: "完美设置"
+      conditions:
+        - "趋势明确且强势"
+        - "位置极佳（极端区或突破点）"
+        - "突破A级+跟随确认"
+        - "成交量>1.5x"
+        - "无任何冲突"
+      action: "立即执行，标准仓位"
+      
+    80_89:
+      range: [0.80, 0.89]
+      meaning: "优秀设置"
+      conditions:
+        - "趋势明确"
+        - "位置良好"
+        - "形态清晰"
+        - "轻微冲突已解决"
+      action: "执行，可能调整仓位"
+      
+    70_79:
+      range: [0.70, 0.79]
+      meaning: "边缘设置"
+      conditions:
+        - "趋势存在但不强"
+        - "位置可接受"
+        - "有冲突但软否决未触发"
+        - "或F级反向机会"
+      action: "需要额外确认"
+      # 🔥 70-79%需要额外检查
+      extra_checks:
+        - "不在震荡中部（35-65%）"
+        - "不是纯逆势（完全相反）"
+        - "成交量>0.5x"
+        - "至少有1个强信号支持"
+      
+    60_69:
+      range: [0.60, 0.69]
+      meaning: "条件不足"
+      conditions:
+        - "多个维度不达标"
+        - "冲突明显"
+        - "或纯粹观望信号"
+      action: "原则上不执行"
+      exceptions:  # 特殊情况
+        - "F级反向在震荡市（软否决系统已处理）"
+        - "高潮反转信号（动态权重已处理）"
+      
+    below_60:
+      range: [0.00, 0.60]
+      meaning: "明确拒绝"
+      action: "不执行，等待更好机会"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 增强冲突检测（补充遗漏）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+additional_conflicts:
+  # 补充1：震荡中部的全面检测
+  ranging_middle_enhanced:
+    enabled: true
+    conditions:
+      market_state: 'ranging'
+      range_position:
+        min: 0.35
+        max: 0.65
+    action: 'force_hold'
+    override_confidence: true  # 覆盖任何置信度
+    message: "震荡中部(35-65%)，无论溢价还是折扣都观望"
+    
+  # 补充2：成交量绝对门槛
+  volume_absolute_threshold:
+    enabled: true
+    conditions:
+      volume_ratio_below: 0.3  # 小于0.3x
+    action: 'force_hold'
+    message: "成交量过低(<0.3x)，市场停滞"
+    
+  # 补充3：极端卖压/买压
+  extreme_pressure:
+    enabled: true
+    sell_pressure_long:
+      conditions:
+        selling_pressure_above: 0.80  # >80%
+        action_is: 'long'
+      penalty: -0.5  # 扣50%
+      message: "卖压80%+还做多，风险极高"
+    buy_pressure_short:
+      conditions:
+        buying_pressure_above: 0.80  # >80%
+        action_is: 'short'
+      penalty: -0.5
+      message: "买压80%+还做空，风险极高"
+      
+  # 补充4：纯逆势交易
+  pure_against_trend:
+    enabled: true
+    conditions:
+      trend_direction: 'strong_down'
+      action_is: 'long'
+    penalty: -0.4
+    message: "强下降趋势中做多，逆势风险"
+    reverse_condition:
+      trend_direction: 'strong_up'
+      action_is: 'short'
+    penalty: -0.4
+    message: "强上升趋势中做空，逆势风险"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 多维度把关系统（额外安全检查）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+multi_dimensional_gates:
+  enabled: true
+  description: "五个关卡独立检查，不替代现有系统"
+  
+  gates:
+    gate_1_cycle:  # 市场周期关
+      name: "市场周期检查"
+      checks:
+        - "not_in_ranging_middle"  # 不在震荡中部
+        - "trend_clear_or_at_boundary"  # 趋势明确或在边界
+      fail_action: "reject"
+      weight: 0.25
+      
+    gate_2_volume:  # 成交量关
+      name: "成交量支持"
+      checks:
+        - "volume_ratio_above_0.5"  # 最低0.5x
+        - "if_breakout_then_above_1.0"  # 突破需>1.0x
+      fail_action: "warning"
+      weight: 0.15
+      
+    gate_3_conflict:  # 冲突关
+      name: "冲突检测"
+      checks:
+        - "no_absolute_conflicts"  # 无绝对冲突
+        - "soft_veto_score_above_minus_0.6"  # 软否决>-0.6
+      fail_action: "reject"
+      weight: 0.20
+      
+    gate_4_confluence:  # 共振关
+      name: "信号共振"
+      checks:
+        - "at_least_2_timeframes_aligned"  # 2个周期一致
+        - "or_clear_reversal_signal"  # 或明确反转信号
+      fail_action: "warning"
+      weight: 0.20
+      
+    gate_5_risk:  # 风险关
+      name: "风险管理"
+      checks:
+        - "stop_loss_reasonable"  # 止损合理
+        - "risk_reward_above_1.5"  # RR>1.5:1
+      fail_action: "reduce_position"
+      weight: 0.20
+      
+  # 通过规则
+  pass_rules:
+    all_gates_pass:
+      action: "execute_normal"
+      position_size: 1.0
+    one_warning:
+      action: "execute_reduced"
+      position_size: 0.5
+    two_warnings:
+      action: "execute_minimum"
+      position_size: 0.25
+    any_reject:
+      action: "do_not_execute"
+      position_size: 0
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 执行流程整合
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+execution_workflow:
+  description: "完整的决策执行流程"
+  
+  step1_existing_system:
+    name: "现有系统评估"
+    processes:
+      - "软否决评分"
+      - "动态权重计算"
+      - "智能冲突解决"
+      - "Follow Through检查"
+      - "F级反向判断"
+      - "第二段陷阱识别"
+      - "高潮检测"
+    output: "初始置信度"
+    
+  step2_interpretation:
+    name: "置信度解释"
+    process: "查找置信度对应的含义层级"
+    output: "执行建议"
+    
+  step3_extra_checks:
+    name: "额外检查（70-79%）"
+    trigger: "置信度在70-79%范围"
+    checks:
+      - "震荡中部检查"
+      - "成交量检查"
+      - "纯逆势检查"
+      - "强信号检查"
+    output: "通过或拒绝"
+    
+  step4_multi_gates:
+    name: "多维度把关"
+    process: "检查5个独立关卡"
+    output: "执行/警告/拒绝"
+    
+  step5_final_decision:
+    name: "最终决策"
+    rules:
+      - "所有检查通过 → 执行"
+      - "有警告 → 降低仓位"
+      - "有拒绝 → 观望"
+    output: "最终交易决策"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 阶段4：智能置信度系统（完全动态）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+confidence_thresholds:
+  # 🔥 基础阈值（可被动态调整）
+  base_thresholds:
+    ranging: 0.55  # 震荡市场降低到55%（原60%）
+    trending: 0.60  # 趋势市场降低到60%（原70%）
+    breakout: 0.55  # 突破时刻55%（原65%）
+    reversal: 0.60  # 反转交易60%
+    unclear: 0.65  # 不明确65%
+  
+  # 🔥 动态调整因子（Price Action核心）
+  dynamic_adjustments:
+    # 市场周期影响
+    market_cycle:
+      strong_trending: -0.10  # 强趋势-10%阈值（更容易交易）
+      weak_trending: +0.05  # 弱趋势+5%阈值
+      strong_ranging: -0.05  # 强震荡-5%阈值
+      transitioning: +0.10  # 转折期+10%阈值（更谨慎）
+    
+    # 位置极端性影响
+    position_extremes:
+      extreme_oversold: -0.15  # <20%极端超卖-15%阈值
+      extreme_overbought: -0.15  # >80%极端超买-15%阈值
+      neutral_zone: +0.10  # 35-65%中性区+10%阈值
+    
+    # Follow Through确认
+    follow_through:
+      strong_confirmation: -0.15  # 强确认(3+根)-15%阈值
+      medium_confirmation: -0.10  # 中确认(2根)-10%阈值
+      no_confirmation: +0.15  # 无确认+15%阈值
+    
+    # 高潮识别
+    climax_detection:
+      confirmed_climax: -0.20  # 确认高潮-20%阈值（高概率反转）
+      potential_climax: -0.10  # 潜在高潮-10%阈值
+    
+    # 第二段陷阱
+    second_leg_trap:
+      identified: -0.15  # 识别到第二段-15%阈值
+      suspected: -0.08  # 怀疑第二段-8%阈值
+  
+  # 🔥 最终阈值计算规则
+  threshold_calculation:
+    method: "additive"  # 加法调整
+    min_threshold: 0.40  # 最低40%（避免太宽松）
+    max_threshold: 0.80  # 最高80%（避免太严格）
+    
+    # 特殊情况覆盖
+    special_overrides:
+      f_grade_reversal: 0.50  # F级反向交易固定50%
+      extreme_climax: 0.45  # 极端高潮固定45%
+      perfect_setup: 0.40  # 完美设置固定40%
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 重要使用说明（AI必读）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+ai_usage_guide:
+  core_understanding:
+    confidence_meaning:
+      old: "置信度 = 成功概率"  # ❌错误理解
+      new: "置信度 = 条件满足度"  # ✅正确理解
+    
+  decision_priority:
+    1: "市场周期判断（最重要）"
+    2: "冲突检测（第二重要）"
+    3: "入场时机（第三重要）"
+    4: "形态信号（最不重要）"
+  
+  key_principles:
+    - "不确定时不交易"
+    - "震荡中部(35-65%)观望"
+    - "逆势不交易（除非明确反转信号）"
+    - "缺量(<0.5x)不交易"
+    - "冲突累积>-0.6拒绝"
+  
+  special_handling:
+    70_79_confidence:
+      meaning: "边缘设置，需要额外检查"
+      must_check:
+        - "是否在震荡中部？"
+        - "是否纯逆势？"
+        - "成交量是否>0.5x？"
+        - "是否有强信号支持？"
+      all_fail_action: "拒绝交易，即使70%+"
+    
+    f_grade_breakout:
+      in_ranging: "可能是反向机会（+30%权重）"
+      in_trending: "危险信号（-40%权重）"
+      need_confirmation: "必须有跟随确认"
+    
+    climax_detection:
+      after_20_bars: "高潮可能性增加"
+      volume_above_2_5x: "确认高潮"
+      action: "准备反转交易"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 数据源使用规范
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+data_sources:
+  layer1:
+    name: "宏观趋势（方向判断层）"
+    timeframes: ['4h', '1h']
+    primary_use: "判断大方向"
+    weight_in_trend: 0.40
+    weight_in_pattern: 0.10
+    weight_in_range: 0.05
+  
+  layer2:
+    name: "中观结构（入场定位层）"
+    timeframes: ['15m', '5m']
+    primary_use: "找入场区域"
+    weight_in_trend: 0.30
+    weight_in_pattern: 0.20
+    weight_in_range: 0.40
+  
+  layer3:
+    name: "微观确认（时机确认层）"
+    timeframes: ['15m_pa', '5m_metrics']
+    primary_use: "确认入场时机"
+    pa_timeframe: '15m'  # PA用15m
+    delta_timeframe: '5m'  # Delta用5m
+    weight_in_trend: 0.30
+    weight_in_pattern: 0.10
+    weight_in_range: 0.55
+  
+  enhanced:
+    name: "高级验证（质量评估层）"
+    use_case: "评估信号质量，检测陷阱"
+    role: "否决权或加成"
+    not_base_score: true
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 日志和调试
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+logging:
+  verbose: true  # 详细日志
+  show_regime: true  # 显示情境识别
+  show_veto: true  # 显示否决检查
+  show_route: true  # 显示路线决策
+  show_conflicts: true  # 显示冲突解决
+  show_final: true  # 显示最终决策
+  # 🆕 新增日志项
+  show_confidence_interpretation: true  # 显示置信度解释
+  show_extra_checks: true  # 显示额外检查
+  show_multi_gates: true  # 显示多维度把关
+  show_workflow: true  # 显示执行流程
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 预期效果和观察重点
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+expected_improvements:
+  error_reduction:
+    ranging_middle_trades: "-90%  # 几乎不会在震荡中部交易"
+    pure_against_trend: "-80%  # 大幅减少逆势交易"
+    low_volume_breakout: "-70%  # 减少缩量假突破"
+    unclear_signals: "-60%  # 减少模糊信号执行"
+  
+  success_rate:
+    before: "40-50%"
+    after: "60-70%"
+    reason: "过滤低质量设置，只做高概率交易"
+  
+  key_improvements:
+    1: "震荡中部(35-65%)会被强制观望"
+    2: "70-79%置信度需要通过额外检查"
+    3: "成交量<0.3x直接拒绝"
+    4: "卖压>80%做多会被拒绝"
+    5: "F级突破在震荡市可能反向交易"
+
+observation_focus:
+  week_1:
+    - "记录70-79%置信度的处理结果"
+    - "观察震荡中部是否正确拒绝"
+    - "统计F级反向交易成功率"
+    - "检查多维度把关效果"
+  
+  week_2:
+    - "分析额外检查的准确性"
+    - "验证冲突解决的合理性"
+    - "评估Follow Through的效果"
+    - "记录高潮反转的成功率"
+  
+  week_3:
+    - "整体胜率变化分析"
+    - "错误交易类型统计"
+    - "最佳设置识别率"
+    - "参数微调建议"
+
+tuning_suggestions:
+  if_too_conservative:
+    - "降低ranging_middle范围到[0.40, 0.60]"
+    - "放宽volume_threshold到0.25"
+    - "减少extra_checks要求"
+    - "提高F级反向权重到+0.4"
+  
+  if_too_aggressive:
+    - "扩大ranging_middle到[0.30, 0.70]"
+    - "提高volume_threshold到0.4"
+    - "增加gate_weights权重"
+    - "降低软否决threshold到-0.5"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🆕 V型反转观察期配置（新增）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+v_reversal_handling:
+  enabled: true
+  description: "V型反转后的特殊处理规则"
+  
+  # 检测窗口
+  detection_window:
+    candles: 20  # 检测最近20根15分钟K线
+    min_drop: 0.03  # 最小下跌幅度3%
+    min_bounce: 0.015  # 最小反弹幅度1.5%
+    max_pullback: 0.01  # 最大回调1%
+    volume_surge: 1.5  # 底部放量1.5倍
+  
+  # 观察期设置
+  observation_period:
+    duration_candles: 20  # 观察20根15分钟K线（5小时）
+    action_during_observation: "cautious"  # 观察期内谨慎交易
+    allowed_actions:
+      - "small_position_only"  # 只允许小仓位
+      - "strict_stop_loss"  # 严格止损
+      - "no_chasing"  # 不追单
+    
+  # 确认信号（满足任一即可结束观察期）
+  confirmation_signals:
+    - name: "首次像样回调"
+      condition: "pullback_depth > 1%"
+      action: "end_observation"
+      notes: "回调后获得支撑，V型确认"
+      
+    - name: "关键位置支撑"
+      condition: "bounce_from_0.618_retracement"
+      action: "end_observation"
+      notes: "在0.618回撤位获得支撑"
+      
+    - name: "形成上升通道"
+      condition: "higher_highs_and_higher_lows"
+      action: "end_observation"
+      notes: "形成明确的上升结构"
+      
+    - name: "突破前高"
+      condition: "break_pre_v_high"
+      action: "end_observation"
+      notes: "突破V型反转前的高点"
+  
+  # 观察期内的交易调整
+  trading_adjustments:
+    confidence_penalty: -0.2  # 置信度扣20%
+    leverage_cap: 10  # 杠杆上限10x
+    position_size_multiplier: 0.5  # 仓位减半
+    stop_loss_tightening: 1.5  # 止损收紧1.5倍
+    
+  # 假V型识别（避免假反转）
+  false_v_detection:
+    - name: "二次探底"
+      condition: "price_below_v_bottom_within_10_candles"
+      action: "cancel_v_reversal"
+      
+    - name: "反弹无力"
+      condition: "bounce_stalls_below_0.382_retracement"
+      action: "downgrade_confidence"
+      
+    - name: "成交量萎缩"
+      condition: "volume_below_average_after_bounce"
+      action: "increase_caution"
+  
+  # V型反转后的优先策略
+  post_v_strategies:
+    strong_v:  # 强V（反弹>5%且无回调）
+      wait_for: "pullback_to_support"
+      entry: "limit_order_at_support"
+      stop: "below_v_bottom"
+      target: "2R_minimum"
+      
+    normal_v:  # 普通V（反弹3-5%）
+      wait_for: "consolidation_pattern"
+      entry: "breakout_of_consolidation"
+      stop: "below_consolidation_low"
+      target: "1.5R"
+      
+    weak_v:  # 弱V（反弹<3%）
+      wait_for: "clear_trend_confirmation"
+      entry: "only_if_strong_signal"
+      stop: "very_tight"
+      target: "1R_quick_exit"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🔥 趋势疲劳检测阈值配置（修订版 - 适配短线交易）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+trend_exhaustion:
+  # 🆕 短线模式配置（2小时内交易）
+  short_term_mode:
+    enabled: true
+    
+    # 趋势年龄阈值（K线数量）- 短线标准
+    trend_age_thresholds:
+      4h: 999      # 忽略4h趋势年龄（对短线无意义）
+      1h: 24       # 1h超过24根（1天）才算老
+      15m: 32      # 15m超过32根（8小时）才算老
+      5m: 48       # 5m超过48根（4小时）才算老
+    
+    # 动量衰减阈值 - 短线更宽松
+    momentum_loss_thresholds:
+      4h: 0.95     # 4h动量衰减95%以上才考虑（几乎忽略）
+      1h: 0.7      # 1h动量衰减70%以上
+      15m: 0.6     # 15m动量衰减60%以上
+      5m: 0.5      # 5m动量衰减50%以上
+    
+    # 疲劳分数阈值 - 短线更宽松
+    score_thresholds:
+      high: 100      # 需要100分才算高疲劳（很难达到）
+      medium: 60     # 60分中等疲劳
+      low: 30        # 30分低疲劳
+    
+    # 置信度影响 - 更温和
+    confidence_impact:
+      high: 0.6      # 高疲劳也只降40%（原来是100%）
+      medium_high: 0.8  # 中高疲劳降20%（原来是50%）
+      medium: 0.85   # 中疲劳降15%（原来是30%）
+      low: 0.95      # 低疲劳降5%（原来是10%）
+    
+    # 区间形成的特殊处理
+    range_formation:
+      # 短线交易中，区间形成不是坏事
+      ignore_for_range_trading: true  # 区间交易策略忽略此项
+      score_weight: 0.5  # 区间形成的分数权重降低50%
+  
+  # 原有配置（保留用于长线）
+  normal_mode:
+    # 极端位置阈值（更严格）
+    position_thresholds:
+      deep_oversold:
+        5m: 0.20     # 5分钟: <20%为深度超卖
+        15m: 0.15    # 15分钟: <15%为深度超卖
+        1h: 0.10     # 1小时: <10%为深度超卖
+      
+      extreme_oversold:
+        5m: 0.15     # 5分钟: <15%为极端超卖
+        15m: 0.10    # 15分钟: <10%为极端超卖
+        1h: 0.08     # 1小时: <8%为极端超卖
+      
+      deep_overbought:
+        5m: 0.80     # 5分钟: >80%为深度超买
+        15m: 0.85    # 15分钟: >85%为深度超买
+        1h: 0.90     # 1小时: >90%为深度超买
+      
+      extreme_overbought:
+        5m: 0.85     # 5分钟: >85%为极端超买
+        15m: 0.90    # 15分钟: >90%为极端超买
+        1h: 0.92     # 1小时: >92%为极端超买
+    
+    # 严重度配置（原配置）
+    severity_levels:
+      high:
+        confidence_impact: 0  # 直接拒绝信号
+        action: "cancel"
+      
+      medium_high:
+        confidence_impact: 0.5  # 置信度降低50%
+        action: "reduce_size"
+      
+      medium:
+        confidence_impact: 0.7  # 置信度降低30%
+        action: "reduce_size"
+      
+      low:
+        confidence_impact: 0.9  # 置信度降低10%
+        action: "monitor"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🌍 市场相关性配置（新增）
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+market_correlation:
+  enabled: true
+  btc_weight: 0.2  # BTC市场状态权重20%
+  
+  # 相关性阈值
+  correlation_thresholds:
+    high: 0.7      # 高相关性
+    medium: 0.5    # 中等相关性
+    low: 0.3       # 低相关性
+  
+  # BTC市场保护
+  btc_protection:
+    # 逆势交易惩罚
+    counter_trend_penalty:
+      bear_long: 0.15    # 熊市做多扣15%
+      strong_bear_long: 0.25  # 强熊市做多扣25%
+      bull_short: 0.15   # 牛市做空扣15%
+      strong_bull_short: 0.25  # 强牛市做空扣25%
+    
+    # 特殊形态调整（温和化）
+    pattern_adjustments:
+      double_bottom_short:  # BTC双底做空惩罚
+        high_quality_signal: 0.10    # 高质量信号(>85%)只扣10%
+        medium_quality_signal: 0.15  # 中等质量信号(75-85%)扣15%
+        low_quality_signal: 0.20     # 低质量信号(<75%)扣20%
+      
+      v_reversal_up_short: 0.20     # V型反转向上做空扣20%
+      v_reversal_down_long: 0.20    # V型反转向下做多扣20%
+    
+    # 极端位置警告
+    extreme_position_penalty:
+      btc_high_long: 0.10   # BTC在高位做多扣10%
+      btc_low_short: 0.10   # BTC在低位做空扣10%
+  
+  # 相对强弱调整
+  relative_strength:
+    threshold: 0.05  # 相对强弱阈值5%
+    weak_penalty: 0.15  # 相对弱势惩罚15%
+    strong_penalty: 0.15  # 相对强势惩罚15%
+
+# 配置版本：2.2（增强版 - 添加趋势疲劳和市场相关性）
+# 更新日期：2025-11-22
+# 核心改进：
+#   1. 明确置信度含义（条件满足度而非成功率）
+#   2. 增强冲突检测（震荡中部全覆盖）
+#   3. 多维度把关（5个独立安全检查）
+#   4. 70-79%额外确认（边缘设置需验证）
+#   5. 执行流程整合（系统化决策过程）
+#   6. 新增趋势疲劳检测阈值
+#   7. 新增市场相关性保护
+

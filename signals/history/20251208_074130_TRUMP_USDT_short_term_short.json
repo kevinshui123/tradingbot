@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T07:10:30.331287",
+  "action": "short",
+  "confidence": 0.8,
+  "entry_price": 5.63,
+  "stop_loss": 5.67,
+  "take_profit": 5.58,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格从Swing High $5.77回落至Swing Low $5.52，形成明显的上下波动，回调幅度达50%以上，持续约10根K线，符合宽幅通道定义。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，1H图呈现下降楔形，且15M图中连续多根阴线收盘于低位，反弹均未能突破前高。趋势强度判断为‘强’，因为下跌K线实体较大，回调迅速且浅，显示空头主导力强。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2高点出现缩量和上影线，显示买方乏力。信号K线质量为中等，虽非大阴线，但结构清晰，符合Al Brooks对回调阻力的定义。\n\n3补充. Price Action模式：5M图上存在Inside Bar（Coiling=2, Grade=A），未突破，位于L2架构下方，为做空提供了精确入场机会。该Inside Bar质量较高，评级为A，表明整理充分，突破概率大。与趋势强度的关系：在强趋势中，Inside Bar通常为短暂休整，随后延续原趋势。与位置的关系：该Inside",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.63,
+    "stop_loss": 5.67,
+    "take_profit": 5.58,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.8,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格从Swing High $5.77回落至Swing Low $5.52，形成明显的上下波动，回调幅度达50%以上，持续约10根K线，符合宽幅通道定义。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，1H图呈现下降楔形，且15M图中连续多根阴线收盘于低位，反弹均未能突破前高。趋势强度判断为‘强’，因为下跌K线实体较大，回调迅速且浅，显示空头主导力强。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2高点出现缩量和上影线，显示买方乏力。信号K线质量为中等，虽非大阴线，但结构清晰，符合Al Brooks对回调阻力的定义。\n\n3补充. Price Action模式：5M图上存在Inside Bar（Coiling=2, Grade=A），未突破，位于L2架构下方，为做空提供了精确入场机会。该Inside Bar质量较高，评级为A，表明整理充分，突破概率大。与趋势强度的关系：在强趋势中，Inside Bar通常为短暂休整，随后延续原趋势。与位置的关系：该Inside"
+  },
+  "market_context": {
+    "symbol_price": 5.63,
+    "symbol_change_24h": -0.0147
+  }
+}

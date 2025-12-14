@@ -1,0 +1,37 @@
+# 核心依赖
+aiohttp>=3.9.0          # 异步HTTP客户端
+websockets>=12.0        # WebSocket客户端
+
+# 数据处理
+pandas>=2.0.0           # 数据分析
+numpy>=1.24.0           # 数值计算
+TA-Lib>=0.4.28          # 技术指标库
+# Note: TA-Lib requires system libraries. Install with:
+# Windows: pip install TA-Lib-0.4.28-cp39-cp39-win_amd64.whl (download from https://www.lfd.uci.edu/~gohlke/pythonlibs/#ta-lib)
+# Linux: sudo apt-get install ta-lib
+# Mac: brew install ta-lib
+
+# AI集成（仅使用OpenAI兼容接口）
+openai>=1.0.0           # Gemini/DeepSeek使用OpenAI兼容接口
+
+# 工具库
+python-dotenv>=1.0.0    # 环境变量管理
+pydantic>=2.0.0         # 数据验证
+tenacity>=8.2.0         # 重试机制
+colorama>=0.4.6         # 彩色输出
+tabulate>=0.9.0         # 表格显示
+pyyaml>=6.0             # YAML配置文件解析（多Agent系统）
+
+# 日志和监控
+loguru>=0.7.0           # 高级日志
+flask>=3.0.0            # Web UI界面
+
+# 测试依赖
+pytest>=7.4.0           # 单元测试
+pytest-asyncio>=0.21.0  # 异步测试
+pytest-mock>=3.11.0     # Mock测试
+
+# 开发工具
+black>=23.0.0           # 代码格式化
+flake8>=6.0.0           # 代码检查
+mypy>=1.5.0             # 类型检查

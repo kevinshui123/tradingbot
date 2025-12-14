@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-01T09:20:07.575324",
+  "action": "short",
+  "confidence": 0.8,
+  "entry_price": 2857.66,
+  "stop_loss": 2870.0,
+  "take_profit": 2830.47,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格在Swing High和Swing Low之间大幅波动，回调幅度大，持续时间长，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H和4H图中连续阴线收盘在低位，每次反弹都失败，且15M图中L2架构明确。趋势强度判断为强，因为K线气势强，大阴线多，收盘位置强势，且多周期共振。3. K线架构：找到L2做空架构，两个相近高点在$2950附近，第二个高点形成后快速回落，信号K线为大实体阴线，质量强。4. Price Action模式：5M图中Inside Bar向下突破，评级C，但K线质量好，成交量放大，与趋势强度关系良好，与位置关系合理，因位置虽高但趋势强。收盘时间考虑：当前所有周期接近收盘，但形态已确认，无需等待。5. 形态逻辑验证：虽然形态为L2，但我需要验证底层逻辑：成交量在突破时放大，说明卖方力量介入；K线质量好，买卖方控盘明确；Context为顺势，是Bear Flag；位置虽在上1/3，但趋势强，位置重要性降低；15M考虑：时间足够，形态快速形成；收盘时间：形态已确认，无需等待。综合判断：形态逻辑强，",
+  "decision": {
+    "action": "short",
+    "entry_price": 2857.66,
+    "stop_loss": 2870.0,
+    "take_profit": 2830.47,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.8,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格在Swing High和Swing Low之间大幅波动，回调幅度大，持续时间长，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H和4H图中连续阴线收盘在低位，每次反弹都失败，且15M图中L2架构明确。趋势强度判断为强，因为K线气势强，大阴线多，收盘位置强势，且多周期共振。3. K线架构：找到L2做空架构，两个相近高点在$2950附近，第二个高点形成后快速回落，信号K线为大实体阴线，质量强。4. Price Action模式：5M图中Inside Bar向下突破，评级C，但K线质量好，成交量放大，与趋势强度关系良好，与位置关系合理，因位置虽高但趋势强。收盘时间考虑：当前所有周期接近收盘，但形态已确认，无需等待。5. 形态逻辑验证：虽然形态为L2，但我需要验证底层逻辑：成交量在突破时放大，说明卖方力量介入；K线质量好，买卖方控盘明确；Context为顺势，是Bear Flag；位置虽在上1/3，但趋势强，位置重要性降低；15M考虑：时间足够，形态快速形成；收盘时间：形态已确认，无需等待。综合判断：形态逻辑强，"
+  },
+  "market_context": {
+    "symbol_price": 2857.66,
+    "symbol_change_24h": -0.049800000000000004
+  }
+}

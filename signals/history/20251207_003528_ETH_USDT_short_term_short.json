@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T22:59:15.968059",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 3054.0,
+  "stop_loss": 3060.0,
+  "take_profit": 3040.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，因15M图显示价格在Swing High与Swing Low之间大幅波动，且回调幅度超过50%，持续约5-10根K线，符合宽幅通道定义。\n\n2. 始终方向：市场为Always In Short，证据来自4H和1H图的持续下跌趋势，特别是1H图显示下降楔形结构，表明空头主导。15M图上连续阴线收于低位，且两次反弹均被压制，进一步确认了始终看跌的方向。\n\n3. 趋势强度：判断为‘强’，因为K线实体大、收盘位置强势，且每次反弹都迅速回落。多周期共振明显，4H、1H、15M均指向下行，形成强烈一致性。\n\n4. K线架构：找到L2做空架构，即两个相近的反弹高点，分别出现在$3056和$3054附近，第二个高点略低于第一个，形成典型的双顶结构。信号K线为第二根阴线，实体较大，收盘于低点，质量中等偏上。\n\n5. Price Action模式：5M图出现IB×1 (Grade=B)，已UP突破，表明短期反弹结束，为做空提供信号。该模式与15M的L2架构形成联动，增强了可信度。\n\n6. 形态逻辑验证：虽然价格在85%高位，但趋势强度强，位置重要性降低。成交量在关键位放大，",
+  "decision": {
+    "action": "short",
+    "entry_price": 3054.0,
+    "stop_loss": 3060.0,
+    "take_profit": 3040.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，因15M图显示价格在Swing High与Swing Low之间大幅波动，且回调幅度超过50%，持续约5-10根K线，符合宽幅通道定义。\n\n2. 始终方向：市场为Always In Short，证据来自4H和1H图的持续下跌趋势，特别是1H图显示下降楔形结构，表明空头主导。15M图上连续阴线收于低位，且两次反弹均被压制，进一步确认了始终看跌的方向。\n\n3. 趋势强度：判断为‘强’，因为K线实体大、收盘位置强势，且每次反弹都迅速回落。多周期共振明显，4H、1H、15M均指向下行，形成强烈一致性。\n\n4. K线架构：找到L2做空架构，即两个相近的反弹高点，分别出现在$3056和$3054附近，第二个高点略低于第一个，形成典型的双顶结构。信号K线为第二根阴线，实体较大，收盘于低点，质量中等偏上。\n\n5. Price Action模式：5M图出现IB×1 (Grade=B)，已UP突破，表明短期反弹结束，为做空提供信号。该模式与15M的L2架构形成联动，增强了可信度。\n\n6. 形态逻辑验证：虽然价格在85%高位，但趋势强度强，位置重要性降低。成交量在关键位放大，"
+  },
+  "market_context": {
+    "symbol_price": 3054.0,
+    "symbol_change_24h": -0.015700000000000002
+  }
+}

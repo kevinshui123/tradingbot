@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-20T04:24:31.228865",
+  "action": "short",
+  "confidence": 0.65,
+  "entry_price": 132.15,
+  "stop_loss": 133.2072,
+  "take_profit": 130.5642,
+  "position_size": 0.03,
+  "leverage": 20,
+  "expected_duration": "TP1:1.2%/TP2:1.6%/TP3:2.0%",
+  "strategy_used": "short_term_batch1_PATTERN_DOMINANT",
+  "trading_strategy": "short_term_batch1_PATTERN_DOMINANT",
+  "reasoning": "【短线策略】SHORT - PATTERN_DOMINANT\n\n🎯 入场方式: Pin Bar确认挂单（突破Pin Bar高点后入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 3小时未达1.0%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: 5m excellent Pin Bar + 趋势支持\n信号: excellent bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 65%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.76 (✅达标, 需>0.45)\n├ 周期对齐度: +0.52 (✅一致)\n├ 4h方向: -1.00 (-5.80%)\n└ 1h方向: -1.00 (-5.42%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 13个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $130.87-$131.70\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 深度折扣区(12.6%)，适合买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.34 (⚠️一般, 需>0.5)\n├ Delta(5m): -21 (卖压)\n├ 动量(3根): +0.02%\n└ PA评分: +28分 (Pin Barbearish(excellent,)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: PATTERN_DOMINANT\n路线: PATTERN_DOMINANT - 5m入场\n否决检查: ✅ 通过\n冲突解决: 极端折扣区(13%) [位置风险已在趋势疲劳检测中评估]\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n5m excellent Pin Bar + 趋势支持\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: double_top(A) | 突破: A+级",
+  "decision": {
+    "action": "short",
+    "entry_price": 132.15,
+    "stop_loss": 133.2072,
+    "take_profit": 130.5642,
+    "position_size": 0.03,
+    "leverage": 20,
+    "confidence": 0.65,
+    "strategy_used": "short_term_batch1_PATTERN_DOMINANT",
+    "trading_strategy": "short_term_batch1_PATTERN_DOMINANT",
+    "expected_duration": "TP1:1.2%/TP2:1.6%/TP3:2.0%",
+    "reasoning": "【短线策略】SHORT - PATTERN_DOMINANT\n\n🎯 入场方式: Pin Bar确认挂单（突破Pin Bar高点后入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 3小时未达1.0%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: 5m excellent Pin Bar + 趋势支持\n信号: excellent bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 65%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.76 (✅达标, 需>0.45)\n├ 周期对齐度: +0.52 (✅一致)\n├ 4h方向: -1.00 (-5.80%)\n└ 1h方向: -1.00 (-5.42%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 13个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $130.87-$131.70\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 深度折扣区(12.6%)，适合买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.34 (⚠️一般, 需>0.5)\n├ Delta(5m): -21 (卖压)\n├ 动量(3根): +0.02%\n└ PA评分: +28分 (Pin Barbearish(excellent,)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: PATTERN_DOMINANT\n路线: PATTERN_DOMINANT - 5m入场\n否决检查: ✅ 通过\n冲突解决: 极端折扣区(13%) [位置风险已在趋势疲劳检测中评估]\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n5m excellent Pin Bar + 趋势支持\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: double_top(A) | 突破: A+级"
+  },
+  "market_context": {
+    "symbol_price": 132.15,
+    "symbol_change_24h": -0.0681
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-28T00:36:43.608884",
+  "action": "long",
+  "confidence": 0.8185500000000001,
+  "entry_price": 142.07,
+  "stop_loss": 141.19514,
+  "take_profit": 143.59791,
+  "position_size": 0.03,
+  "leverage": 20,
+  "expected_duration": "TP1:1.1%/TP2:1.1%/TP3:1.1%",
+  "strategy_used": "short_term_batch1_TREND_FOLLOWING",
+  "trading_strategy": "short_term_batch1_TREND_FOLLOWING",
+  "reasoning": "【短线策略】LONG - TREND_FOLLOWING\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 4小时未达1.2%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 多头趋势回调\n结构: 趋势long（清晰度85%），价格位置44%（中性区） + 在看涨OB附近，PA\n信号: 价格回调+买压\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 82%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.85 (✅达标, 需>0.45)\n├ 周期对齐度: +0.54 (✅一致)\n├ 4h方向: +0.80 (+7.65%)\n└ 1h方向: +0.80 (-1.02%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 4个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $142.24-$143.25\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 折扣区(P/D位置35.7%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.43 (⚠️一般, 需>0.5)\n├ Delta(5m): +512 (买压)\n├ 动量(3根): +0.13%\n└ PA评分: +0分 (无Price Action信号)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: TREND_FOLLOWING\n路线: A - 趋势跟随\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n趋势long（清晰度85%），价格位置44%（中性区） + 在看涨OB附近，PA中性",
+  "decision": {
+    "action": "long",
+    "entry_price": 142.07,
+    "stop_loss": 141.19514,
+    "take_profit": 143.59791,
+    "position_size": 0.03,
+    "leverage": 20,
+    "confidence": 0.8185500000000001,
+    "strategy_used": "short_term_batch1_TREND_FOLLOWING",
+    "trading_strategy": "short_term_batch1_TREND_FOLLOWING",
+    "expected_duration": "TP1:1.1%/TP2:1.1%/TP3:1.1%",
+    "reasoning": "【短线策略】LONG - TREND_FOLLOWING\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 4小时未达1.2%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 多头趋势回调\n结构: 趋势long（清晰度85%），价格位置44%（中性区） + 在看涨OB附近，PA\n信号: 价格回调+买压\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 82%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.85 (✅达标, 需>0.45)\n├ 周期对齐度: +0.54 (✅一致)\n├ 4h方向: +0.80 (+7.65%)\n└ 1h方向: +0.80 (-1.02%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 4个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $142.24-$143.25\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 折扣区(P/D位置35.7%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.43 (⚠️一般, 需>0.5)\n├ Delta(5m): +512 (买压)\n├ 动量(3根): +0.13%\n└ PA评分: +0分 (无Price Action信号)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: TREND_FOLLOWING\n路线: A - 趋势跟随\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n趋势long（清晰度85%），价格位置44%（中性区） + 在看涨OB附近，PA中性"
+  },
+  "market_context": {
+    "symbol_price": 142.07,
+    "symbol_change_24h": 0.0333
+  }
+}

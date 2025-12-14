@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T08:11:08.203336",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 3021.61,
+  "stop_loss": 3030.0,
+  "take_profit": 3000.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（可达50%），且回调持续约5-10根K线，呈阶梯状。这种结构符合Al Brooks定义的宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线收盘在低位，且每次反弹都被压制。特别是1H图中的下降楔形形态，进一步确认了空头主导。趋势强度判断为‘强’，因为K线实体较大，回调浅且迅速，显示卖方控盘力强。\n\n3. K线架构：找到L2做空架构，即两个相近高点，分别位于$3050和$3045附近。第二个高点为阴线收盘，上影线长，显示多头无力反攻。信号K线质量为中等，但结合大周期趋势，仍具参考价值。\n\n3补充. Price Action模式：15M图上有Inside Bar: Coiling=3, Grade=A+, 未突破，表明市场在整理。5M图也有Inside Bar: Coiling=1, Grade=B, 未突破，与15M形成共振。这些整理形态支持L2架构的成立，且未突破意味着空头仍占优。\n\n3补充. 形态逻辑验证：虽然L2架构的K线质量一般，但我需要验证底层逻辑：\n- 成",
+  "decision": {
+    "action": "short",
+    "entry_price": 3021.61,
+    "stop_loss": 3030.0,
+    "take_profit": 3000.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（可达50%），且回调持续约5-10根K线，呈阶梯状。这种结构符合Al Brooks定义的宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线收盘在低位，且每次反弹都被压制。特别是1H图中的下降楔形形态，进一步确认了空头主导。趋势强度判断为‘强’，因为K线实体较大，回调浅且迅速，显示卖方控盘力强。\n\n3. K线架构：找到L2做空架构，即两个相近高点，分别位于$3050和$3045附近。第二个高点为阴线收盘，上影线长，显示多头无力反攻。信号K线质量为中等，但结合大周期趋势，仍具参考价值。\n\n3补充. Price Action模式：15M图上有Inside Bar: Coiling=3, Grade=A+, 未突破，表明市场在整理。5M图也有Inside Bar: Coiling=1, Grade=B, 未突破，与15M形成共振。这些整理形态支持L2架构的成立，且未突破意味着空头仍占优。\n\n3补充. 形态逻辑验证：虽然L2架构的K线质量一般，但我需要验证底层逻辑：\n- 成"
+  },
+  "market_context": {
+    "symbol_price": 3021.61,
+    "symbol_change_24h": -0.0388
+  }
+}

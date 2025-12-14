@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-28T19:05:26.412941",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 141.8,
+  "stop_loss": 142.5,
+  "take_profit": 140.5,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（可达50%），回调持续5-15根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H图显示下降楔形，且4H图也呈现下行趋势。连续阴线收盘在低位，每次反弹都未能突破前高，表明空头控盘。\n\n3. 趋势强度：判断为强，因为K线气势强劲，最近几根K线为大实体阴线，收盘在低位，且回调后立即反弹乏力，显示卖方力量持续。多周期共振明显，4H、1H、15M均指向下行。\n\n4. K线架构：找到L2做空架构，即第二波反弹后的反转。两个相近高点出现在$142.50附近，形成双顶结构，信号K线质量中等，实体较大，收盘在低位。\n\n5. Price Action模式：5M图上Inside Bar（IB×1 (B)）已向下突破，评级为B，质量较好。15M图上Inside Bar（IB×1 (C)）尚未突破，但形态完整，与5M联动，增强信号可信度。\n\n6. 形态逻辑验证：虽然形态看似复杂，但我需要验证底层逻辑：\n   - 成交量：在反弹阶段呈现萎缩，说明买方无力，卖方占据优势。\n   - K线质量：",
+  "decision": {
+    "action": "short",
+    "entry_price": 141.8,
+    "stop_loss": 142.5,
+    "take_profit": 140.5,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（可达50%），回调持续5-15根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H图显示下降楔形，且4H图也呈现下行趋势。连续阴线收盘在低位，每次反弹都未能突破前高，表明空头控盘。\n\n3. 趋势强度：判断为强，因为K线气势强劲，最近几根K线为大实体阴线，收盘在低位，且回调后立即反弹乏力，显示卖方力量持续。多周期共振明显，4H、1H、15M均指向下行。\n\n4. K线架构：找到L2做空架构，即第二波反弹后的反转。两个相近高点出现在$142.50附近，形成双顶结构，信号K线质量中等，实体较大，收盘在低位。\n\n5. Price Action模式：5M图上Inside Bar（IB×1 (B)）已向下突破，评级为B，质量较好。15M图上Inside Bar（IB×1 (C)）尚未突破，但形态完整，与5M联动，增强信号可信度。\n\n6. 形态逻辑验证：虽然形态看似复杂，但我需要验证底层逻辑：\n   - 成交量：在反弹阶段呈现萎缩，说明买方无力，卖方占据优势。\n   - K线质量："
+  },
+  "market_context": {
+    "symbol_price": 141.8,
+    "symbol_change_24h": -0.0027
+  }
+}

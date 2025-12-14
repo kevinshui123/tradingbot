@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-19T17:10:12.699027",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 7.036,
+  "stop_loss": 7.1767199999999995,
+  "take_profit": 6.727663778929123,
+  "position_size": 0.03,
+  "leverage": 20,
+  "expected_duration": "4.4%",
+  "strategy_used": "short_term_batch1_PATTERN_DOMINANT",
+  "trading_strategy": "short_term_batch1_PATTERN_DOMINANT",
+  "reasoning": "【短线策略】SHORT - PATTERN_DOMINANT\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 3小时未达1.0%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: A+级rising_wedge形态完成，直接交易\n信号: 价格反弹+卖压\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 70%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.42 (❌未达标, 需>0.45)\n├ 周期对齐度: -0.02 (⚠️冲突)\n├ 4h方向: +0.05 (+0.10%)\n└ 1h方向: -0.48 (-0.96%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 12个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $7.03-$7.08\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ✅检测到\n└ Premium/Discount: 折扣区(46.8%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.40 (⚠️一般, 需>0.5)\n├ Delta(5m): +94 (买压)\n├ 动量(3根): -0.42%\n└ PA评分: +0分 (无Price Action信号)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: PATTERN_DOMINANT\n路线: D - 形态主导\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\nA+级rising_wedge形态完成，直接交易\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: rising_wedge(A+) | 突破: A+级",
+  "decision": {
+    "action": "short",
+    "entry_price": 7.036,
+    "stop_loss": 7.1767199999999995,
+    "take_profit": 6.727663778929123,
+    "position_size": 0.03,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term_batch1_PATTERN_DOMINANT",
+    "trading_strategy": "short_term_batch1_PATTERN_DOMINANT",
+    "expected_duration": "4.4%",
+    "reasoning": "【短线策略】SHORT - PATTERN_DOMINANT\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 3小时未达1.0%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: A+级rising_wedge形态完成，直接交易\n信号: 价格反弹+卖压\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 70%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.42 (❌未达标, 需>0.45)\n├ 周期对齐度: -0.02 (⚠️冲突)\n├ 4h方向: +0.05 (+0.10%)\n└ 1h方向: -0.48 (-0.96%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 12个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $7.03-$7.08\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ✅检测到\n└ Premium/Discount: 折扣区(46.8%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.40 (⚠️一般, 需>0.5)\n├ Delta(5m): +94 (买压)\n├ 动量(3根): -0.42%\n└ PA评分: +0分 (无Price Action信号)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: PATTERN_DOMINANT\n路线: D - 形态主导\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\nA+级rising_wedge形态完成，直接交易\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: rising_wedge(A+) | 突破: A+级"
+  },
+  "market_context": {
+    "symbol_price": 7.036,
+    "symbol_change_24h": 0.009899999999999999
+  }
+}

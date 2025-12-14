@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-01T18:47:46.906049",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 5.75,
+  "stop_loss": 5.78,
+  "take_profit": 5.7,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌后出现两次反弹高点（L1/L2），形成典型的L2做空架构，符合Al Brooks的‘旗形’模式，即趋势延续前的整理。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均显示下降趋势，1H图呈现下降三角形结构，且15M图上连续阴线收盘于低位，空头反转多次失败。\n\n3. 趋势强度：判断为‘强’，因为4H和1H图上的下跌动能充足，K线实体较大，且每次反弹均被快速打压，显示空头控盘能力强。15M图上L2架构的形成也表明市场在回调中仍保持下行压力。\n\n3补充. Price Action模式：15M图上存在一个Grade=C的Inside Bar，已向下突破，表明整理结束，趋势恢复。5M图上存在一个Grade=B的Inside Bar，虽向上突破，但未能维持，随后快速回落，说明多头力量不足，空头反扑迅速。这两个信号与大趋势一致，支持做空。\n\n3补充. 形态逻辑验证：虽然形态看似在低位，但需验证底层逻辑。成交量在反弹高点处放大，表明卖压增强；K线质量方面，L2架构的第二个高点为小实体带长上影线，显示买方无力；Conte",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.75,
+    "stop_loss": 5.78,
+    "take_profit": 5.7,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌后出现两次反弹高点（L1/L2），形成典型的L2做空架构，符合Al Brooks的‘旗形’模式，即趋势延续前的整理。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均显示下降趋势，1H图呈现下降三角形结构，且15M图上连续阴线收盘于低位，空头反转多次失败。\n\n3. 趋势强度：判断为‘强’，因为4H和1H图上的下跌动能充足，K线实体较大，且每次反弹均被快速打压，显示空头控盘能力强。15M图上L2架构的形成也表明市场在回调中仍保持下行压力。\n\n3补充. Price Action模式：15M图上存在一个Grade=C的Inside Bar，已向下突破，表明整理结束，趋势恢复。5M图上存在一个Grade=B的Inside Bar，虽向上突破，但未能维持，随后快速回落，说明多头力量不足，空头反扑迅速。这两个信号与大趋势一致，支持做空。\n\n3补充. 形态逻辑验证：虽然形态看似在低位，但需验证底层逻辑。成交量在反弹高点处放大，表明卖压增强；K线质量方面，L2架构的第二个高点为小实体带长上影线，显示买方无力；Conte"
+  },
+  "market_context": {
+    "symbol_price": 5.75,
+    "symbol_change_24h": -0.049699999999999994
+  }
+}

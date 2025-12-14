@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-20T16:51:11.326479",
+  "action": "short",
+  "confidence": 0.75,
+  "entry_price": 3035.17,
+  "stop_loss": 3054.1349999999993,
+  "take_profit": 3006.7225000000008,
+  "position_size": 0.03,
+  "leverage": 20,
+  "expected_duration": "TP1:0.9%/TP2:1.2%/TP3:1.9%",
+  "strategy_used": "short_term_batch1_RANGE_TRADING",
+  "trading_strategy": "short_term_batch1_RANGE_TRADING",
+  "reasoning": "【短线策略】SHORT - RANGE_TRADING\n\n🎯 入场方式: Pin Bar确认挂单（突破Pin Bar高点后入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 2小时未达0.6%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: Premium区域(86%)，excellent Pin Bar拒绝\n信号: excellent bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 75%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.15 (❌未达标, 需>0.45)\n├ 周期对齐度: -0.30 (⚠️冲突)\n├ 4h方向: -1.00 (-2.74%)\n└ 1h方向: +0.73 (+1.45%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 11个 (✅有有效OB)\n├ 最近OB: bearish OB (weak) at $3034.41-$3042.91\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 深度溢价区(86.3%)，适合卖出\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.34 (⚠️一般, 需>0.5)\n├ Delta(5m): +38 (买压)\n├ 动量(3根): -0.01%\n└ PA评分: +28分 (Pin Barbearish(excellent,)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: RANGE_TRADING\n路线: C - 区间交易\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\nPremium区域(86%)，excellent Pin Bar拒绝",
+  "decision": {
+    "action": "short",
+    "entry_price": 3035.17,
+    "stop_loss": 3054.1349999999993,
+    "take_profit": 3006.7225000000008,
+    "position_size": 0.03,
+    "leverage": 20,
+    "confidence": 0.75,
+    "strategy_used": "short_term_batch1_RANGE_TRADING",
+    "trading_strategy": "short_term_batch1_RANGE_TRADING",
+    "expected_duration": "TP1:0.9%/TP2:1.2%/TP3:1.9%",
+    "reasoning": "【短线策略】SHORT - RANGE_TRADING\n\n🎯 入场方式: Pin Bar确认挂单（突破Pin Bar高点后入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 2小时未达0.6%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 震荡区间\n结构: Premium区域(86%)，excellent Pin Bar拒绝\n信号: excellent bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 75%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.15 (❌未达标, 需>0.45)\n├ 周期对齐度: -0.30 (⚠️冲突)\n├ 4h方向: -1.00 (-2.74%)\n└ 1h方向: +0.73 (+1.45%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 11个 (✅有有效OB)\n├ 最近OB: bearish OB (weak) at $3034.41-$3042.91\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 深度溢价区(86.3%)，适合卖出\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.34 (⚠️一般, 需>0.5)\n├ Delta(5m): +38 (买压)\n├ 动量(3根): -0.01%\n└ PA评分: +28分 (Pin Barbearish(excellent,)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: RANGE_TRADING\n路线: C - 区间交易\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\nPremium区域(86%)，excellent Pin Bar拒绝"
+  },
+  "market_context": {
+    "symbol_price": 3035.17,
+    "symbol_change_24h": -0.0158
+  }
+}

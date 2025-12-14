@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-02T09:56:13.705159",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 2793.88,
+  "stop_loss": 2805.0,
+  "take_profit": 2775.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前处于宽幅通道阶段，观察到15M图中连续下跌走势后出现两次反弹高点（L1/L2），形成典型的L2做空架构，符合Al Brooks对‘回调做空’的定义。\n\n2. 始终方向：市场为Always In Short，证据来自4H和1H图中持续的阴线收盘、多次反弹失败以及下降楔形结构。趋势强度判断为‘强’，因为最近几根K线实体较大，回调幅度有限，且每次反弹均被快速打压，显示出卖方主导力。\n\n3. K线架构：找到L2做空架构，两个高点分别位于$2800和$2802附近，第二个高点为长上影线阴线，随后出现大阴线确认，信号K线质量为中等偏上。\n\n3补充. Price Action模式：5M图中出现Inside Bar（IB×1 B），已向下突破，与15M的L2架构形成联动。Inside Bar评级为B，虽非最高，但在关键支撑位附近出现，且突破方向与主趋势一致，增强了信号可信度。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar已突破，形态已确认，可视为有效信号。\n\n3补充. 形态逻辑验证：虽然L2架构位于中位区，但其成立基于多周期共振——1H/4H下降趋势、15M L2",
+  "decision": {
+    "action": "short",
+    "entry_price": 2793.88,
+    "stop_loss": 2805.0,
+    "take_profit": 2775.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前处于宽幅通道阶段，观察到15M图中连续下跌走势后出现两次反弹高点（L1/L2），形成典型的L2做空架构，符合Al Brooks对‘回调做空’的定义。\n\n2. 始终方向：市场为Always In Short，证据来自4H和1H图中持续的阴线收盘、多次反弹失败以及下降楔形结构。趋势强度判断为‘强’，因为最近几根K线实体较大，回调幅度有限，且每次反弹均被快速打压，显示出卖方主导力。\n\n3. K线架构：找到L2做空架构，两个高点分别位于$2800和$2802附近，第二个高点为长上影线阴线，随后出现大阴线确认，信号K线质量为中等偏上。\n\n3补充. Price Action模式：5M图中出现Inside Bar（IB×1 B），已向下突破，与15M的L2架构形成联动。Inside Bar评级为B，虽非最高，但在关键支撑位附近出现，且突破方向与主趋势一致，增强了信号可信度。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar已突破，形态已确认，可视为有效信号。\n\n3补充. 形态逻辑验证：虽然L2架构位于中位区，但其成立基于多周期共振——1H/4H下降趋势、15M L2"
+  },
+  "market_context": {
+    "symbol_price": 2793.88,
+    "symbol_change_24h": -0.0192
+  }
+}

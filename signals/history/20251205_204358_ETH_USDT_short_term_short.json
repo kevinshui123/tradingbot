@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-05T19:58:18.872805",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 3132.56,
+  "stop_loss": 3140.0,
+  "take_profit": 3115.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中有明显的回调幅度（约15%），回调持续5-8根K线，呈阶梯状，符合宽幅通道定义。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图连续阴线收盘于低位，且多次反弹失败。趋势强度判断为‘强’，因为4H图中MA20持续向下，1H图中形成下降楔形，且最近下跌K线实体大、收盘低，显示空头控盘。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为当前反弹高点，形成有效的回调高点。信号K线在L2点附近，质量中等，虽非大阳线，但上影线长，显示买方无力。\n\n3补充. Price Action模式：5M图中存在Inside Bar（Coiling=1, Grade=C），尚未突破，但处于L2架构下方，表明整理中。与趋势强度的关系：在强趋势中，这种整理通常为短暂回调，不构成反转。与位置的关系：L2点位于Swing范围的41.3%，在中下区域，符合做空逻辑。收盘时间考虑：当前K线接近收盘，但L2架构已形成，形态确认度高。\n\n3补充. 形态逻辑验证：虽然L2架构信号K线质量中等，但我需要验证底层逻辑：\n",
+  "decision": {
+    "action": "short",
+    "entry_price": 3132.56,
+    "stop_loss": 3140.0,
+    "take_profit": 3115.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中有明显的回调幅度（约15%），回调持续5-8根K线，呈阶梯状，符合宽幅通道定义。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图连续阴线收盘于低位，且多次反弹失败。趋势强度判断为‘强’，因为4H图中MA20持续向下，1H图中形成下降楔形，且最近下跌K线实体大、收盘低，显示空头控盘。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2为当前反弹高点，形成有效的回调高点。信号K线在L2点附近，质量中等，虽非大阳线，但上影线长，显示买方无力。\n\n3补充. Price Action模式：5M图中存在Inside Bar（Coiling=1, Grade=C），尚未突破，但处于L2架构下方，表明整理中。与趋势强度的关系：在强趋势中，这种整理通常为短暂回调，不构成反转。与位置的关系：L2点位于Swing范围的41.3%，在中下区域，符合做空逻辑。收盘时间考虑：当前K线接近收盘，但L2架构已形成，形态确认度高。\n\n3补充. 形态逻辑验证：虽然L2架构信号K线质量中等，但我需要验证底层逻辑：\n"
+  },
+  "market_context": {
+    "symbol_price": 3132.56,
+    "symbol_change_24h": -0.0175
+  }
+}

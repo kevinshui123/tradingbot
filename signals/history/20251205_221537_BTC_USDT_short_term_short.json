@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-05T21:49:18.191340",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 90272.9,
+  "stop_loss": 90400.0,
+  "take_profit": 90000.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（约50%），且回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线，且每次反弹都未能突破前期高点，空头控制力强。趋势强度判断为‘强’，因为K线实体大，收盘在低位，且回调深度有限，显示卖方力量充足。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），且第二个高点未能突破第一个高点，形成双顶看跌旗形。信号K线在L2点附近，质量为‘强’，因为K线为小实体阴线，显示买方无力。\n\n3补充. Price Action模式：5M图上出现IB×2 (Grade=A) 并向下突破，与15M的L2架构一致，提供精确入场信号。评级为A，说明形态质量高，但需结合其他维度验证。\n\n3补充. 形态逻辑验证：虽然形态为L2做空，但我需要验证底层逻辑：\n- 成交量：15M图上，L2形成时成交量未萎缩，显示卖方力量持续；5M图上，Inside Bar突破前成交量温和，突破后放量，支持真实卖压。\n- K线质量：L2架构的两个高点均为小实体或长",
+  "decision": {
+    "action": "short",
+    "entry_price": 90272.9,
+    "stop_loss": 90400.0,
+    "take_profit": 90000.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度（约50%），且回调持续5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示连续阴线，且每次反弹都未能突破前期高点，空头控制力强。趋势强度判断为‘强’，因为K线实体大，收盘在低位，且回调深度有限，显示卖方力量充足。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），且第二个高点未能突破第一个高点，形成双顶看跌旗形。信号K线在L2点附近，质量为‘强’，因为K线为小实体阴线，显示买方无力。\n\n3补充. Price Action模式：5M图上出现IB×2 (Grade=A) 并向下突破，与15M的L2架构一致，提供精确入场信号。评级为A，说明形态质量高，但需结合其他维度验证。\n\n3补充. 形态逻辑验证：虽然形态为L2做空，但我需要验证底层逻辑：\n- 成交量：15M图上，L2形成时成交量未萎缩，显示卖方力量持续；5M图上，Inside Bar突破前成交量温和，突破后放量，支持真实卖压。\n- K线质量：L2架构的两个高点均为小实体或长"
+  },
+  "market_context": {
+    "symbol_price": 90272.9,
+    "symbol_change_24h": -0.0245
+  }
+}

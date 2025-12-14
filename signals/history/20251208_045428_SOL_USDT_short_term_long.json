@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T09:56:23.546933",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 132.6,
+  "stop_loss": 133.0,
+  "take_profit": 131.5,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上价格在$131.31至$134.12之间波动，回调幅度较大，持续约5-15根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下行趋势，1H图呈现下降楔形，4H图处于宽幅下行通道。15M图上连续阴线收盘在低位，每次反弹都被压制，形成L2做空架构，表明空头主导。\n\n3. 趋势强度：判断为强，因为1H和4H图上的下行趋势由连续大阴线推动，且每次反弹均被迅速打压。15M图上L2架构形成后，价格未能突破，显示空头力量持续。\n\n4. K线架构：找到L2做空架构，两个相近高点在$132.80附近，第二个高点（L2）为小实体阴线，收盘于中部，显示买方无力。其后一根阳线实体较小，收于下部，进一步确认空头控盘。\n\n5. Price Action模式：5M图上Inside Bar Coiling=1, Grade=C，已向下突破，提供短期做空信号。该模式与15M的L2架构一致，增强信号可信度。\n\n6. 形态逻辑验证：虽然L2信号K线为小实体，但结合1H/4H趋势和5M Inside Bar",
+  "decision": {
+    "action": "short",
+    "entry_price": 132.6,
+    "stop_loss": 133.0,
+    "take_profit": 131.5,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上价格在$131.31至$134.12之间波动，回调幅度较大，持续约5-15根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下行趋势，1H图呈现下降楔形，4H图处于宽幅下行通道。15M图上连续阴线收盘在低位，每次反弹都被压制，形成L2做空架构，表明空头主导。\n\n3. 趋势强度：判断为强，因为1H和4H图上的下行趋势由连续大阴线推动，且每次反弹均被迅速打压。15M图上L2架构形成后，价格未能突破，显示空头力量持续。\n\n4. K线架构：找到L2做空架构，两个相近高点在$132.80附近，第二个高点（L2）为小实体阴线，收盘于中部，显示买方无力。其后一根阳线实体较小，收于下部，进一步确认空头控盘。\n\n5. Price Action模式：5M图上Inside Bar Coiling=1, Grade=C，已向下突破，提供短期做空信号。该模式与15M的L2架构一致，增强信号可信度。\n\n6. 形态逻辑验证：虽然L2信号K线为小实体，但结合1H/4H趋势和5M Inside Bar"
+  },
+  "market_context": {
+    "symbol_price": 132.6,
+    "symbol_change_24h": -0.0067
+  }
+}

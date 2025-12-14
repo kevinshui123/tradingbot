@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T06:05:42.815597",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 3040.89,
+  "stop_loss": 3045.0,
+  "take_profit": 3035.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High $3069.13和Swing Low $3006.57之间震荡，回调幅度较大，持续约5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示为下降趋势，1H图呈现下降楔形结构，且15M图上连续阴线收盘在低位，多次反弹失败。趋势强度判断为‘强’，因为K线实体较大，回调浅尝辄止，且成交量在关键位置放大，显示空头力量强劲。\n\n3. K线架构：找到L2做空架构，即两个相近高点分别出现在$3045和$3042附近，第二个高点未能突破前高，形成双顶形态。信号K线在第二个高点处，实体较小，但收于高位，质量中等。\n\n3补充. Price Action模式：5M图上存在Inside Bar（IB×1 (C)），已向下突破，评级为C级，形态质量一般，但突破方向明确。该Inside Bar位于15M图的L2架构内部，与大趋势一致，增强了信号可靠性。收盘时间考虑：5M图接近收盘，但突破已发生，形态确认。\n\n3补充. 形态逻辑验证：虽然Inside Bar评级仅为C级",
+  "decision": {
+    "action": "short",
+    "entry_price": 3040.89,
+    "stop_loss": 3045.0,
+    "take_profit": 3035.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High $3069.13和Swing Low $3006.57之间震荡，回调幅度较大，持续约5-10根K线，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示为下降趋势，1H图呈现下降楔形结构，且15M图上连续阴线收盘在低位，多次反弹失败。趋势强度判断为‘强’，因为K线实体较大，回调浅尝辄止，且成交量在关键位置放大，显示空头力量强劲。\n\n3. K线架构：找到L2做空架构，即两个相近高点分别出现在$3045和$3042附近，第二个高点未能突破前高，形成双顶形态。信号K线在第二个高点处，实体较小，但收于高位，质量中等。\n\n3补充. Price Action模式：5M图上存在Inside Bar（IB×1 (C)），已向下突破，评级为C级，形态质量一般，但突破方向明确。该Inside Bar位于15M图的L2架构内部，与大趋势一致，增强了信号可靠性。收盘时间考虑：5M图接近收盘，但突破已发生，形态确认。\n\n3补充. 形态逻辑验证：虽然Inside Bar评级仅为C级"
+  },
+  "market_context": {
+    "symbol_price": 3040.89,
+    "symbol_change_24h": 0.0077
+  }
+}

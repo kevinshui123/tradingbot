@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T01:38:29.091864",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 6.01,
+  "stop_loss": 6.05,
+  "take_profit": 5.95,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌走势段，回调幅度达50%以上，K线呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均显示下行趋势，1H图中形成下降楔形，且15M图上连续阴线收盘于低位，空头反转多次失败。\n\n3. 趋势强度：判断为‘强’，因为K线气势强劲，大阴线多，每次反弹均被迅速打压，且多周期共振（4H、1H、15M均向下），成交量在关键点位放大，显示卖方控盘。\n\n4. K线架构：找到L2做空架构，两个相近高点（L1/L2）在$6.17附近，形成双顶看跌旗形，信号K线为5M图上的bearish Outside Bar，实体大、影线短，收盘于低位，质量强。\n\n5. Price Action模式：15M图上有Inside Bar Coiling=2，Grade=A，已向下突破，表明市场在整理后选择方向；5M图上有bearish Outside Bar，Grade=A，进一步确认方向。两者与趋势强度一致，且位置在L2架构附近，逻辑自洽。\n\n6. 形态逻辑验证：虽然价格位于下1/3折扣区，但趋势强度为‘强’，因此位",
+  "decision": {
+    "action": "short",
+    "entry_price": 6.01,
+    "stop_loss": 6.05,
+    "take_profit": 5.95,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上连续下跌走势段，回调幅度达50%以上，K线呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图均显示下行趋势，1H图中形成下降楔形，且15M图上连续阴线收盘于低位，空头反转多次失败。\n\n3. 趋势强度：判断为‘强’，因为K线气势强劲，大阴线多，每次反弹均被迅速打压，且多周期共振（4H、1H、15M均向下），成交量在关键点位放大，显示卖方控盘。\n\n4. K线架构：找到L2做空架构，两个相近高点（L1/L2）在$6.17附近，形成双顶看跌旗形，信号K线为5M图上的bearish Outside Bar，实体大、影线短，收盘于低位，质量强。\n\n5. Price Action模式：15M图上有Inside Bar Coiling=2，Grade=A，已向下突破，表明市场在整理后选择方向；5M图上有bearish Outside Bar，Grade=A，进一步确认方向。两者与趋势强度一致，且位置在L2架构附近，逻辑自洽。\n\n6. 形态逻辑验证：虽然价格位于下1/3折扣区，但趋势强度为‘强’，因此位"
+  },
+  "market_context": {
+    "symbol_price": 6.01,
+    "symbol_change_24h": -0.0344
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T04:22:59.676656",
+  "action": "long",
+  "confidence": 0.85,
+  "entry_price": 91100.0,
+  "stop_loss": 90950,
+  "take_profit": 91500,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上连续上涨走势段，伴随两次明显回调（H1/H2），形成阶梯状上升结构，符合Al Brooks定义的宽幅通道特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图上连续大阳线收盘在高位，每次空头反转都未能跌破前低，且最近一次回调后迅速反弹，形成H2架构，表明买方主导。\n\n3. 趋势强度：判断为强，因为多维度验证：4H和1H趋势一致向上，15M图上K线实体较大，回调幅度有限且快速反弹，成交量在关键点位温和放大，整体表现出强劲的上涨动能。\n\n3补充. Price Action模式：15M图上识别出Inside Bar（Coiling=1, Grade=B），已向下突破，这表明短期卖压释放，可能为回调结束信号。该Inside Bar位于H2架构附近，与趋势方向一致，增强信号可信度。5M图上也有Inside Bar形成，但尚未突破，需等待确认。\n\n3补充. 形态逻辑验证：虽然Inside Bar评级为B，但我需要验证底层逻辑：\n- 成交量：在H2低点处出现温和放量，表明买方介入，支持反转故事。",
+  "decision": {
+    "action": "long",
+    "entry_price": 91100.0,
+    "stop_loss": 90950,
+    "take_profit": 91500,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上连续上涨走势段，伴随两次明显回调（H1/H2），形成阶梯状上升结构，符合Al Brooks定义的宽幅通道特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图上连续大阳线收盘在高位，每次空头反转都未能跌破前低，且最近一次回调后迅速反弹，形成H2架构，表明买方主导。\n\n3. 趋势强度：判断为强，因为多维度验证：4H和1H趋势一致向上，15M图上K线实体较大，回调幅度有限且快速反弹，成交量在关键点位温和放大，整体表现出强劲的上涨动能。\n\n3补充. Price Action模式：15M图上识别出Inside Bar（Coiling=1, Grade=B），已向下突破，这表明短期卖压释放，可能为回调结束信号。该Inside Bar位于H2架构附近，与趋势方向一致，增强信号可信度。5M图上也有Inside Bar形成，但尚未突破，需等待确认。\n\n3补充. 形态逻辑验证：虽然Inside Bar评级为B，但我需要验证底层逻辑：\n- 成交量：在H2低点处出现温和放量，表明买方介入，支持反转故事。"
+  },
+  "market_context": {
+    "symbol_price": 91100.0,
+    "symbol_change_24h": -0.0033
+  }
+}

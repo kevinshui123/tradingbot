@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T06:35:43.297032",
+  "action": "long",
+  "confidence": 0.85,
+  "entry_price": 131.5,
+  "stop_loss": 130.8,
+  "take_profit": 133.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上有明显的H2架构，且价格在Swing High $136.38与Swing Low $127.70之间震荡，形成阶梯状上升。2. 始终方向：市场是Always In Long，证据是15M连续多根大阳线，每次回调都被拉起，且1H图显示上升三角形结构。趋势强度判断为‘强’，因为K线气势强劲，回调浅且快，多周期共振明显。3. K线架构：找到H2做多架构，第二个低点（L2）在$131.50附近，信号K线为大阳线，质量很强。4. Price Action模式：5M图上出现IB×3 A+，已向上突破，与15M的H2架构形成联动，确认了短期方向。5. 形态逻辑验证：虽然价格在中1/3区域，但H2架构的完整性和多周期共振构成了强逻辑。成交量在H2低点处温和放大，买方控盘；反转K线为大阳线，确认多头主导；Context完全对齐，1H和4H均为上升趋势。趋势强度为‘强’，降低了位置的重要性。6. 80%法则：当前为趋势中的回调，非区间突破，不违反80%法则。7. 价格位置：Position 45%，在中1/3区域。趋势强度为‘强’，因此位置重要性降",
+  "decision": {
+    "action": "long",
+    "entry_price": 131.5,
+    "stop_loss": 130.8,
+    "take_profit": 133.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图上有明显的H2架构，且价格在Swing High $136.38与Swing Low $127.70之间震荡，形成阶梯状上升。2. 始终方向：市场是Always In Long，证据是15M连续多根大阳线，每次回调都被拉起，且1H图显示上升三角形结构。趋势强度判断为‘强’，因为K线气势强劲，回调浅且快，多周期共振明显。3. K线架构：找到H2做多架构，第二个低点（L2）在$131.50附近，信号K线为大阳线，质量很强。4. Price Action模式：5M图上出现IB×3 A+，已向上突破，与15M的H2架构形成联动，确认了短期方向。5. 形态逻辑验证：虽然价格在中1/3区域，但H2架构的完整性和多周期共振构成了强逻辑。成交量在H2低点处温和放大，买方控盘；反转K线为大阳线，确认多头主导；Context完全对齐，1H和4H均为上升趋势。趋势强度为‘强’，降低了位置的重要性。6. 80%法则：当前为趋势中的回调，非区间突破，不违反80%法则。7. 价格位置：Position 45%，在中1/3区域。趋势强度为‘强’，因此位置重要性降"
+  },
+  "market_context": {
+    "symbol_price": 131.5,
+    "symbol_change_24h": -0.005
+  }
+}

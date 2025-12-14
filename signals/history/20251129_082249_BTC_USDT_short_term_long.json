@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T07:12:27.223776",
+  "action": "long",
+  "confidence": 0.85,
+  "entry_price": 91050.0,
+  "stop_loss": 90950,
+  "take_profit": 91500,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图中连续上涨走势段，回调幅度较大但未跌破Swing Low，形成H2架构，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图中连续阳线收盘在高位，每次空头反转都失败，且15M图中H2架构形成，表明买方持续控盘。趋势强度判断为‘强’，因为K线气势强劲，回调浅尝辄止，多周期共振一致向上。\n\n3. K线架构：找到H2做多架构，两个相近低点分别在$91000和$91050附近，信号K线为中等阳线，质量中等，但结构完整。\n\n3补充. Price Action模式：15M图中Inside Bar Coiling=1, Grade=B，已DOWN突破，但突破方向向下，与主趋势矛盾，需警惕假突破。5M图中Inside Bar Coiling=1, Grade=C，未突破，形态尚不稳定。与趋势强度的关系：主趋势强，因此Inside Bar的突破方向需结合上下文判断，当前向下突破可能只是短期噪音。与位置的关系：价格位于下1/3，位置安全，即使Inside Bar向下突破，也不影响整体趋势判断。收盘时间考虑：当前K",
+  "decision": {
+    "action": "long",
+    "entry_price": 91050.0,
+    "stop_loss": 90950,
+    "take_profit": 91500,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到15M图中连续上涨走势段，回调幅度较大但未跌破Swing Low，形成H2架构，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图中连续阳线收盘在高位，每次空头反转都失败，且15M图中H2架构形成，表明买方持续控盘。趋势强度判断为‘强’，因为K线气势强劲，回调浅尝辄止，多周期共振一致向上。\n\n3. K线架构：找到H2做多架构，两个相近低点分别在$91000和$91050附近，信号K线为中等阳线，质量中等，但结构完整。\n\n3补充. Price Action模式：15M图中Inside Bar Coiling=1, Grade=B，已DOWN突破，但突破方向向下，与主趋势矛盾，需警惕假突破。5M图中Inside Bar Coiling=1, Grade=C，未突破，形态尚不稳定。与趋势强度的关系：主趋势强，因此Inside Bar的突破方向需结合上下文判断，当前向下突破可能只是短期噪音。与位置的关系：价格位于下1/3，位置安全，即使Inside Bar向下突破，也不影响整体趋势判断。收盘时间考虑：当前K"
+  },
+  "market_context": {
+    "symbol_price": 91050.0,
+    "symbol_change_24h": -0.0031
+  }
+}

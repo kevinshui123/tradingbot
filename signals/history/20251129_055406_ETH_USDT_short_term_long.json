@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T04:07:35.928190",
+  "action": "long",
+  "confidence": 0.85,
+  "entry_price": 3041.95,
+  "stop_loss": 3037.0,
+  "take_profit": 3060.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到价格在经历一波上涨后进入回调，但回调幅度有限，且在H2架构处获得支撑，显示出明显的趋势延续特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图上连续多个阳线收盘于高位，且每次回调都被拉起，显示空头反转失败。趋势强度判断为‘强’，因为K线气势强劲，大实体多，回调浅且快速反弹，多周期共振明显。\n\n3. K线架构：找到H2做多架构，即两个相近的回调低点（H1和H2），第二个低点略低于第一个，形成双底结构。信号K线为大阳线，收盘于高位，质量强。\n\n3补充. Price Action模式：15M图上识别出Inside Bar（Coiling=4, Grade=A+），已向上突破，表明整理结束，趋势恢复。该模式与趋势强度高度一致，且发生在H2架构附近，增强了信号可靠性。5M图上Inside Bar（Coiling=1, Grade=B）已向下突破，显示短期回调，但整体方向仍与15M一致。\n\n3补充. 形态逻辑验证：虽然形态看似简单，但我需要验证底层逻辑：\n- 成交量：在H2架构形成过程中，第二个低点成",
+  "decision": {
+    "action": "long",
+    "entry_price": 3041.95,
+    "stop_loss": 3037.0,
+    "take_profit": 3060.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅上升通道，因为观察到价格在经历一波上涨后进入回调，但回调幅度有限，且在H2架构处获得支撑，显示出明显的趋势延续特征。\n\n2. 始终方向：市场是Always In Long，证据是4H和1H图均显示上升趋势，15M图上连续多个阳线收盘于高位，且每次回调都被拉起，显示空头反转失败。趋势强度判断为‘强’，因为K线气势强劲，大实体多，回调浅且快速反弹，多周期共振明显。\n\n3. K线架构：找到H2做多架构，即两个相近的回调低点（H1和H2），第二个低点略低于第一个，形成双底结构。信号K线为大阳线，收盘于高位，质量强。\n\n3补充. Price Action模式：15M图上识别出Inside Bar（Coiling=4, Grade=A+），已向上突破，表明整理结束，趋势恢复。该模式与趋势强度高度一致，且发生在H2架构附近，增强了信号可靠性。5M图上Inside Bar（Coiling=1, Grade=B）已向下突破，显示短期回调，但整体方向仍与15M一致。\n\n3补充. 形态逻辑验证：虽然形态看似简单，但我需要验证底层逻辑：\n- 成交量：在H2架构形成过程中，第二个低点成"
+  },
+  "market_context": {
+    "symbol_price": 3041.95,
+    "symbol_change_24h": 0.0025
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-25T13:37:09.696423",
+  "action": "long",
+  "confidence": 0.8809350000000001,
+  "entry_price": 2930.85,
+  "stop_loss": 2895.6798,
+  "take_profit": 3010.35722,
+  "position_size": 0.03,
+  "leverage": 20,
+  "expected_duration": "TP1:2.7%/TP2:2.7%/TP3:2.7%",
+  "strategy_used": "short_term_batch1_TREND_FOLLOWING",
+  "trading_strategy": "short_term_batch1_TREND_FOLLOWING",
+  "reasoning": "【短线策略】LONG - TREND_FOLLOWING\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 4小时未达1.2%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 多头趋势回调\n结构: 趋势long（清晰度75%），价格位置50%（中性区） + 在看涨OB附近，PA\n信号: weak bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 88%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.75 (✅达标, 需>0.45)\n├ 周期对齐度: +0.48 (✅一致)\n├ 4h方向: +0.80 (+6.46%)\n└ 1h方向: +0.80 (+4.70%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 8个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $2918.09-$2930.66\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 折扣区(29.1%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.50 (✅良好, 需>0.5)\n├ Delta(5m): +57 (买压)\n├ 动量(3根): +0.32%\n└ PA评分: +20分 (Pin Barbearish(weak, +20分)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: TREND_FOLLOWING\n路线: A - 趋势跟随\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n趋势long（清晰度75%），价格位置50%（中性区） + 在看涨OB附近，PA中性\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: ascending_channel(A) | 突破: A+级",
+  "decision": {
+    "action": "long",
+    "entry_price": 2930.85,
+    "stop_loss": 2895.6798,
+    "take_profit": 3010.35722,
+    "position_size": 0.03,
+    "leverage": 20,
+    "confidence": 0.8809350000000001,
+    "strategy_used": "short_term_batch1_TREND_FOLLOWING",
+    "trading_strategy": "short_term_batch1_TREND_FOLLOWING",
+    "expected_duration": "TP1:2.7%/TP2:2.7%/TP3:2.7%",
+    "reasoning": "【短线策略】LONG - TREND_FOLLOWING\n\n🎯 入场方式: 市价单（立即入场）\n📊 仓位管理: 第1笔30%试探\n🔄 移动止损: 盈利≥0.8%激活Chandelier Exit\n⏰ 时间止损: 4小时未达1.2%退出\n🔄 反转退出: 检测opposite PA信号立即平仓\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【开仓参数】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n背景: 多头趋势回调\n结构: 趋势long（清晰度75%），价格位置50%（中性区） + 在看涨OB附近，PA\n信号: weak bearish pin bar\n止损: 计算中...（结构止损）\n目标: 1-4h\n杠杆: 20x\n置信度: 88%\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【止盈止损详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【量化指标详情】\n━━━━━━━━━━━━━━━━━━━━━━━\n\n第1层: 大周期趋势 (4h/1h)\n├ 趋势清晰度: 0.75 (✅达标, 需>0.45)\n├ 周期对齐度: +0.48 (✅一致)\n├ 4h方向: +0.80 (+6.46%)\n└ 1h方向: +0.80 (+4.70%)\n\n第2层: SMC结构 (15m主)\n├ Order Block: 8个 (✅有有效OB)\n├ 最近OB: bullish OB (weak) at $2918.09-$2930.66\n├ FVG缺口: S级0多/0空\n├ 流动性扫荡: ❌无\n└ Premium/Discount: 折扣区(29.1%)，偏向买入\n\n第3层: 入场时机 (5m)\n├ 入场质量: 0.50 (✅良好, 需>0.5)\n├ Delta(5m): +57 (买压)\n├ 动量(3根): +0.32%\n└ PA评分: +20分 (Pin Barbearish(weak, +20分)\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【决策路径】\n━━━━━━━━━━━━━━━━━━━━━━━\n情境: TREND_FOLLOWING\n路线: A - 趋势跟随\n否决检查: ✅ 通过\n冲突解决: ✅ 无冲突\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【路线决策理由】\n━━━━━━━━━━━━━━━━━━━━━━━\n趋势long（清晰度75%），价格位置50%（中性区） + 在看涨OB附近，PA中性\n\n━━━━━━━━━━━━━━━━━━━━━━━\n【增强分析】\n━━━━━━━━━━━━━━━━━━━━━━━\n形态: ascending_channel(A) | 突破: A+级"
+  },
+  "market_context": {
+    "symbol_price": 2930.85,
+    "symbol_change_24h": 0.0229
+  }
+}

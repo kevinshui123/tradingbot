@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-11-29T05:36:25.210128",
+  "action": "long",
+  "confidence": 0.8,
+  "entry_price": 137.5,
+  "stop_loss": 136.8,
+  "take_profit": 140.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前处于宽幅上升通道，因为15M图上出现了明显的回调结构（H2架构），且回调幅度较大（约50%），持续时间较长（5-10根K线），符合宽幅通道的特征。同时，4H和1H周期均显示上升趋势，1H图为上升三角形，表明市场处于强势整理阶段。\n\n2. 始终方向：市场是Always In Long，证据是15M图上连续出现的大阳线，每次回调都未能跌破前低，且在H2架构处形成双底形态。趋势强度判断为‘强’，因为K线气势强劲，回调深度有限，且多周期共振明显（4H、1H、15M均向上）。\n\n3. K线架构：找到H2做多架构，两个低点分别在$137.50和$137.60附近，构成有效支撑。信号K线为阳线，但实体较小，质量为中等。5M图上也有Inside Bar（Coiling=2, Grade=A），提供精确入场信号。\n\n3补充. Price Action模式：15M图上存在Inside Bar（Coiling=1, Grade=B），但尚未突破；5M图上Inside Bar（Coiling=2, Grade=A）更高质量，且位于H2架构附近，预示着潜在的向上动能。这些模式与趋势强度一致，",
+  "decision": {
+    "action": "long",
+    "entry_price": 137.5,
+    "stop_loss": 136.8,
+    "take_profit": 140.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.8,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前处于宽幅上升通道，因为15M图上出现了明显的回调结构（H2架构），且回调幅度较大（约50%），持续时间较长（5-10根K线），符合宽幅通道的特征。同时，4H和1H周期均显示上升趋势，1H图为上升三角形，表明市场处于强势整理阶段。\n\n2. 始终方向：市场是Always In Long，证据是15M图上连续出现的大阳线，每次回调都未能跌破前低，且在H2架构处形成双底形态。趋势强度判断为‘强’，因为K线气势强劲，回调深度有限，且多周期共振明显（4H、1H、15M均向上）。\n\n3. K线架构：找到H2做多架构，两个低点分别在$137.50和$137.60附近，构成有效支撑。信号K线为阳线，但实体较小，质量为中等。5M图上也有Inside Bar（Coiling=2, Grade=A），提供精确入场信号。\n\n3补充. Price Action模式：15M图上存在Inside Bar（Coiling=1, Grade=B），但尚未突破；5M图上Inside Bar（Coiling=2, Grade=A）更高质量，且位于H2架构附近，预示着潜在的向上动能。这些模式与趋势强度一致，"
+  },
+  "market_context": {
+    "symbol_price": 137.5,
+    "symbol_change_24h": -0.032
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "symbol": "BTC/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T07:17:56.658411",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 89814.7,
+  "stop_loss": 89900,
+  "take_profit": 89400,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图中连续下跌走势段，期间出现两次反弹，形成L2做空架构，符合宽幅通道中顺势做空的特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图中连续阴线收盘于低位，且Swing High被有效跌破，每次反弹均未能站稳前高，空头控制力强。趋势强度判断为‘强’，因为K线实体大、收盘位置稳定，且成交量在关键点位放大，显示卖压持续。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2未能突破L1，且后续收出大阴线，形成典型的‘旗形’（Bear Flag）。信号K线为大阴线，实体长、下影短，卖方控盘明显，质量为强。\n\n3补充. Price Action模式：5M图上出现Inside Bar（Coiling=1, Grade=B），其向上突破后立即回落，形成假突破，进一步验证空头主导。该模式与15M的L2架构高度一致，且发生在L2反弹高点附近，增强了信号可靠性。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar突破后快速回落，形态已确认，可视为有效信号。\n\n3补充. 形态逻辑验证：虽然价格位",
+  "decision": {
+    "action": "short",
+    "entry_price": 89814.7,
+    "stop_loss": 89900,
+    "take_profit": 89400,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图中连续下跌走势段，期间出现两次反弹，形成L2做空架构，符合宽幅通道中顺势做空的特征。\n\n2. 始终方向：市场为Always In Short，证据是4H和1H图中连续阴线收盘于低位，且Swing High被有效跌破，每次反弹均未能站稳前高，空头控制力强。趋势强度判断为‘强’，因为K线实体大、收盘位置稳定，且成交量在关键点位放大，显示卖压持续。\n\n3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），其中L2未能突破L1，且后续收出大阴线，形成典型的‘旗形’（Bear Flag）。信号K线为大阴线，实体长、下影短，卖方控盘明显，质量为强。\n\n3补充. Price Action模式：5M图上出现Inside Bar（Coiling=1, Grade=B），其向上突破后立即回落，形成假突破，进一步验证空头主导。该模式与15M的L2架构高度一致，且发生在L2反弹高点附近，增强了信号可靠性。收盘时间考虑：当前5M和15M均接近收盘，但Inside Bar突破后快速回落，形态已确认，可视为有效信号。\n\n3补充. 形态逻辑验证：虽然价格位"
+  },
+  "market_context": {
+    "symbol_price": 89814.7,
+    "symbol_change_24h": 0.0072
+  }
+}

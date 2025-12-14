@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-02T10:31:02.181783",
+  "action": "short",
+  "confidence": 0.7,
+  "entry_price": 127.95,
+  "stop_loss": 128.54,
+  "take_profit": 126.5,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上回调幅度较大（可达50%），回调持续5-15根K线（1.25-3.75小时），K线重叠多，呈阶梯状。2. 始终方向：市场是Always In Short，证据是4H和1H图上连续阴线收于低位，且1H图中出现下降楔形结构。趋势强度判断为强，因为K线气势强劲，每次反弹都被快速打压，且成交量在关键点位放大。3. K线架构：找到L2做空架构，即第二波反弹后的反转，两个相近高点在$128.00附近。信号K线在$128.00位置，质量中等。3补充. Price Action模式：Inside Bar在$128.00附近形成，但尚未突破，评级C；Fakey Pattern为bullish，但出现在高位，评级B。与趋势强度的关系：尽管有看涨信号，但它们出现在高位，符合‘80%法则’中对假突破的预期。与位置的关系：价格位于溢价区，但趋势强度强，位置重要性降低。收盘时间考虑：当前K线接近收盘，形态尚未完全确认。3补充. 形态逻辑验证：虽然形态上有Fakey和Inside Bar，但我需要验证底层逻辑：- 成交量：在关键反弹点放大，表明卖压持续增强。- K",
+  "decision": {
+    "action": "short",
+    "entry_price": 127.95,
+    "stop_loss": 128.54,
+    "take_profit": 126.5,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上回调幅度较大（可达50%），回调持续5-15根K线（1.25-3.75小时），K线重叠多，呈阶梯状。2. 始终方向：市场是Always In Short，证据是4H和1H图上连续阴线收于低位，且1H图中出现下降楔形结构。趋势强度判断为强，因为K线气势强劲，每次反弹都被快速打压，且成交量在关键点位放大。3. K线架构：找到L2做空架构，即第二波反弹后的反转，两个相近高点在$128.00附近。信号K线在$128.00位置，质量中等。3补充. Price Action模式：Inside Bar在$128.00附近形成，但尚未突破，评级C；Fakey Pattern为bullish，但出现在高位，评级B。与趋势强度的关系：尽管有看涨信号，但它们出现在高位，符合‘80%法则’中对假突破的预期。与位置的关系：价格位于溢价区，但趋势强度强，位置重要性降低。收盘时间考虑：当前K线接近收盘，形态尚未完全确认。3补充. 形态逻辑验证：虽然形态上有Fakey和Inside Bar，但我需要验证底层逻辑：- 成交量：在关键反弹点放大，表明卖压持续增强。- K"
+  },
+  "market_context": {
+    "symbol_price": 127.95,
+    "symbol_change_24h": -0.0015
+  }
+}

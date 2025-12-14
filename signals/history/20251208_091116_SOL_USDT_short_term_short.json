@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T08:16:24.603283",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 131.8,
+  "stop_loss": 132.5,
+  "take_profit": 130.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High $136.38和Swing Low $127.70之间波动，且回调幅度较大（可达50%），回调持续约5-10根K线，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下降趋势，且15M图上连续阴线收盘在低位，每次反弹都被压制。趋势强度判断为‘强’，因为K线气势强，大阴线多，且回调后立即反弹，显示出强烈的卖方控盘。3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），第二个高点（L2）带有长上影线，显示空头反击。信号K线质量为中等，但结构清晰。4. Price Action模式：5M图上有一个Inside Bar（IB×2），评级A，尚未突破，可能提供精确入场点。15M图上有一个bearish Fakey Pattern，评级B，进一步支持做空。5. 形态逻辑验证：虽然形态清晰，但我需要验证底层逻辑。成交量在反弹高点处未放量，表明买方无力；K线质量显示空头控盘；Context与大周期一致，属于顺势回调；位置虽在中1/3，但趋势强度强，因此可接受；15M时间框架",
+  "decision": {
+    "action": "short",
+    "entry_price": 131.8,
+    "stop_loss": 132.5,
+    "take_profit": 130.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为15M图显示价格在Swing High $136.38和Swing Low $127.70之间波动，且回调幅度较大（可达50%），回调持续约5-10根K线，呈阶梯状。2. 始终方向：市场是Always In Short，证据是1H和4H图均显示下降趋势，且15M图上连续阴线收盘在低位，每次反弹都被压制。趋势强度判断为‘强’，因为K线气势强，大阴线多，且回调后立即反弹，显示出强烈的卖方控盘。3. K线架构：找到L2做空架构，即两个相近的反弹高点（L1和L2），第二个高点（L2）带有长上影线，显示空头反击。信号K线质量为中等，但结构清晰。4. Price Action模式：5M图上有一个Inside Bar（IB×2），评级A，尚未突破，可能提供精确入场点。15M图上有一个bearish Fakey Pattern，评级B，进一步支持做空。5. 形态逻辑验证：虽然形态清晰，但我需要验证底层逻辑。成交量在反弹高点处未放量，表明买方无力；K线质量显示空头控盘；Context与大周期一致，属于顺势回调；位置虽在中1/3，但趋势强度强，因此可接受；15M时间框架"
+  },
+  "market_context": {
+    "symbol_price": 131.8,
+    "symbol_change_24h": -0.0014000000000000002
+  }
+}

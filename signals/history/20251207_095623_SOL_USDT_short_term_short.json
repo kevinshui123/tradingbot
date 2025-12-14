@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-07T09:34:11.262310",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 132.67,
+  "stop_loss": 133.1,
+  "take_profit": 131.31,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前处于宽幅下降通道，因为观察到15M图上连续多个下跌走势段，每个上涨回调均未能突破前一高点，形成阶梯式下行结构。2. 始终方向：市场是Always In Short，证据是1H图上连续三根大阴线收盘在低位，且每次反弹均被迅速打压，显示空头主导。趋势强度判断为‘强’，因为K线实体大，回调浅，且4H图上MA20向下倾斜，显示长期动能充足。3. K线架构：找到L2做空架构，两个相近高点分别在$133.00和$133.10，形成压力区。信号K线在L2点附近，质量中等，但有5M Inside Bar确认。4. Price Action模式：5M图上出现IB×2 (A)，Coiling=2，Grade=A，未突破，但随后向上突破并收大阴线，确认卖压。与趋势强度关系：强趋势中，此类Inside Bar更可能是假突破，实则为卖方诱多。与位置关系：位于L2点附近，是理想的做空点。收盘时间考虑：接近收盘，但信号已确认，不影响判断。5. 形态逻辑验证：虽然形态为Inside Bar，但我需要验证底层逻辑：成交量在突破时放大，显示真实卖压；K线质量中等，但突破后大阴线显示空头控盘；Conte",
+  "decision": {
+    "action": "short",
+    "entry_price": 132.67,
+    "stop_loss": 133.1,
+    "take_profit": 131.31,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前处于宽幅下降通道，因为观察到15M图上连续多个下跌走势段，每个上涨回调均未能突破前一高点，形成阶梯式下行结构。2. 始终方向：市场是Always In Short，证据是1H图上连续三根大阴线收盘在低位，且每次反弹均被迅速打压，显示空头主导。趋势强度判断为‘强’，因为K线实体大，回调浅，且4H图上MA20向下倾斜，显示长期动能充足。3. K线架构：找到L2做空架构，两个相近高点分别在$133.00和$133.10，形成压力区。信号K线在L2点附近，质量中等，但有5M Inside Bar确认。4. Price Action模式：5M图上出现IB×2 (A)，Coiling=2，Grade=A，未突破，但随后向上突破并收大阴线，确认卖压。与趋势强度关系：强趋势中，此类Inside Bar更可能是假突破，实则为卖方诱多。与位置关系：位于L2点附近，是理想的做空点。收盘时间考虑：接近收盘，但信号已确认，不影响判断。5. 形态逻辑验证：虽然形态为Inside Bar，但我需要验证底层逻辑：成交量在突破时放大，显示真实卖压；K线质量中等，但突破后大阴线显示空头控盘；Conte"
+  },
+  "market_context": {
+    "symbol_price": 132.67,
+    "symbol_change_24h": -0.0070999999999999995
+  }
+}

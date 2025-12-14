@@ -1,0 +1,33 @@
+{
+  "symbol": "SOL/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-02T00:20:38.985284",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 124.7,
+  "stop_loss": 125.5,
+  "take_profit": 123.5,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格在Swing High $139.83和Swing Low $125.41之间震荡，回调幅度较大（约50%），且K线重叠较多，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，1H图中可见明显的下降楔形结构，15M图中连续阴线收盘在低位，且每次反弹都被压制。趋势强度判断为‘强’，因为K线实体较大，回调后立即反跌，显示出较强的卖方控盘能力。\n\n3. K线架构：找到L2做空架构，即两个相近高点分别出现在$126.50和$126.30，第二个高点未能突破前高，随后出现连续阴线，形成典型的双顶看跌旗形（DT Bear Flag）。信号K线质量为中等，第二根高点K线实体较小，但后续跟进K线表现强劲。\n\n3补充. Price Action模式：5M图显示Inside Bar Coiling=1, Grade=C，未突破，位于L2架构下方，符合整理形态特征。与趋势强度的关系：在强趋势中，Inside Bar通常代表短暂整理，而非反转信号。与位置的关系：该Inside Bar形",
+  "decision": {
+    "action": "short",
+    "entry_price": 124.7,
+    "stop_loss": 125.5,
+    "take_profit": 123.5,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图中价格在Swing High $139.83和Swing Low $125.41之间震荡，回调幅度较大（约50%），且K线重叠较多，呈阶梯状，符合宽幅通道特征。\n\n2. 始终方向：市场是Always In Short，证据是4H和1H图均显示下降趋势，1H图中可见明显的下降楔形结构，15M图中连续阴线收盘在低位，且每次反弹都被压制。趋势强度判断为‘强’，因为K线实体较大，回调后立即反跌，显示出较强的卖方控盘能力。\n\n3. K线架构：找到L2做空架构，即两个相近高点分别出现在$126.50和$126.30，第二个高点未能突破前高，随后出现连续阴线，形成典型的双顶看跌旗形（DT Bear Flag）。信号K线质量为中等，第二根高点K线实体较小，但后续跟进K线表现强劲。\n\n3补充. Price Action模式：5M图显示Inside Bar Coiling=1, Grade=C，未突破，位于L2架构下方，符合整理形态特征。与趋势强度的关系：在强趋势中，Inside Bar通常代表短暂整理，而非反转信号。与位置的关系：该Inside Bar形"
+  },
+  "market_context": {
+    "symbol_price": 124.7,
+    "symbol_change_24h": -0.09849999999999999
+  }
+}

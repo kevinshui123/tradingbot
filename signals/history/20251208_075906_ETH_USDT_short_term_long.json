@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-08T07:34:38.476624",
+  "action": "long",
+  "confidence": 0.7,
+  "entry_price": 3045.0,
+  "stop_loss": 3030.0,
+  "take_profit": 3080.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅上升通道，因为15M图显示连续上涨走势，伴随多次回调，回调幅度较大（约50%），持续时间较长（5-15根K线），呈阶梯状，符合宽幅通道定义。\n\n2. 始终方向：市场为Always In Long，证据是4H和1H图均显示上升趋势，1H图呈现上升通道结构，且近期连续大阳线收盘在高位，空头反转屡次失败，显示买方主导。\n\n3. 趋势强度：判断为‘强’，因为4H和1H均显示强劲上行动能，15M图中上涨K线实体大、影线短，回调快速反弹，显示市场弹性好，多周期共振强烈。\n\n3补充. Price Action模式：15M图识别出一个bearish Fakey Pattern，但其评级为B，且出现在H2架构之后，可能为假信号。同时存在Inside Bar（Coiling=1, Grade=B），但尚未突破。这些模式与主趋势方向一致，不构成反向信号。5M图也有Inside Bar（Grade=C），未突破，提示短期整理。\n\n3补充. 形态逻辑验证：虽然H2反转K线质量偏弱，但整体逻辑仍较强。成交量在上涨阶段放大，回调阶段萎缩，显示买方力量占优。K线质量方面，H2点虽为小实体阴线",
+  "decision": {
+    "action": "long",
+    "entry_price": 3045.0,
+    "stop_loss": 3030.0,
+    "take_profit": 3080.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.7,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅上升通道，因为15M图显示连续上涨走势，伴随多次回调，回调幅度较大（约50%），持续时间较长（5-15根K线），呈阶梯状，符合宽幅通道定义。\n\n2. 始终方向：市场为Always In Long，证据是4H和1H图均显示上升趋势，1H图呈现上升通道结构，且近期连续大阳线收盘在高位，空头反转屡次失败，显示买方主导。\n\n3. 趋势强度：判断为‘强’，因为4H和1H均显示强劲上行动能，15M图中上涨K线实体大、影线短，回调快速反弹，显示市场弹性好，多周期共振强烈。\n\n3补充. Price Action模式：15M图识别出一个bearish Fakey Pattern，但其评级为B，且出现在H2架构之后，可能为假信号。同时存在Inside Bar（Coiling=1, Grade=B），但尚未突破。这些模式与主趋势方向一致，不构成反向信号。5M图也有Inside Bar（Grade=C），未突破，提示短期整理。\n\n3补充. 形态逻辑验证：虽然H2反转K线质量偏弱，但整体逻辑仍较强。成交量在上涨阶段放大，回调阶段萎缩，显示买方力量占优。K线质量方面，H2点虽为小实体阴线"
+  },
+  "market_context": {
+    "symbol_price": 3045.0,
+    "symbol_change_24h": 0.0053
+  }
+}

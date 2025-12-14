@@ -1,0 +1,33 @@
+{
+  "symbol": "ETH/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-05T21:57:14.773861",
+  "action": "short",
+  "confidence": 0.78,
+  "entry_price": 3100.0,
+  "stop_loss": 3115.0,
+  "take_profit": 3080.0,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上有明显的L2做空架构，即两次反弹至相近高点后回落，形成双顶结构。这表明市场处于震荡下行阶段，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据来自1H和4H图的持续下行趋势，以及15M图中连续阴线收盘在低位，反弹屡次失败。趋势强度判断为‘强’，因为K线实体较大，收盘位置强势，且多次反弹未能突破前高，显示出空头控盘力强。\n\n3. K线架构：找到L2做空架构，信号K线位于第二个反弹高点，实体较小且带有长上影线，质量为中等。该架构在15M图上形成于约6根K线内，符合快速形成的特征，适合4小时短线交易。\n\n3补充. Price Action模式：图表中标注了Fakey Pattern（bearish, Grade=B）和Inside Bar（Coiling=1, Grade=C, 已UP突破）。Fakey Pattern出现在L2反弹高点附近，提示潜在反转；Inside Bar在低点区域向上突破，但当前价格已跌破，暗示短期反弹失败。这些模式与整体趋势一致，增强了做空逻辑。\n\n3补充. 形态逻辑验证：虽然形态为L2，但",
+  "decision": {
+    "action": "short",
+    "entry_price": 3100.0,
+    "stop_loss": 3115.0,
+    "take_profit": 3080.0,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.78,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前为宽幅通道，观察到15M图上有明显的L2做空架构，即两次反弹至相近高点后回落，形成双顶结构。这表明市场处于震荡下行阶段，符合宽幅通道特征。\n\n2. 始终方向：市场为Always In Short，证据来自1H和4H图的持续下行趋势，以及15M图中连续阴线收盘在低位，反弹屡次失败。趋势强度判断为‘强’，因为K线实体较大，收盘位置强势，且多次反弹未能突破前高，显示出空头控盘力强。\n\n3. K线架构：找到L2做空架构，信号K线位于第二个反弹高点，实体较小且带有长上影线，质量为中等。该架构在15M图上形成于约6根K线内，符合快速形成的特征，适合4小时短线交易。\n\n3补充. Price Action模式：图表中标注了Fakey Pattern（bearish, Grade=B）和Inside Bar（Coiling=1, Grade=C, 已UP突破）。Fakey Pattern出现在L2反弹高点附近，提示潜在反转；Inside Bar在低点区域向上突破，但当前价格已跌破，暗示短期反弹失败。这些模式与整体趋势一致，增强了做空逻辑。\n\n3补充. 形态逻辑验证：虽然形态为L2，但"
+  },
+  "market_context": {
+    "symbol_price": 3100.0,
+    "symbol_change_24h": -0.022400000000000003
+  }
+}

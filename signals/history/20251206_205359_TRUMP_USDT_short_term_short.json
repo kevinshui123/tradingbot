@@ -1,0 +1,33 @@
+{
+  "symbol": "TRUMP/USDT",
+  "signal_type": "short_term",
+  "timestamp": "2025-12-06T19:37:21.562701",
+  "action": "short",
+  "confidence": 0.85,
+  "entry_price": 5.73,
+  "stop_loss": 5.77,
+  "take_profit": 5.68,
+  "position_size": 0.05,
+  "leverage": 20,
+  "expected_duration": "2h",
+  "strategy_used": "short_term",
+  "trading_strategy": "short_term",
+  "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度，持续约5-10根K线，呈阶梯状回落，且没有形成稳定区间。2. 始终方向：市场是Always In Short，证据是1H和4H图均显示连续阴线，每根阴线收盘在低位，且多次反弹失败，形成下降楔形结构。3. 趋势强度：判断为强，因为K线实体较大，回调浅尝辄止，每次反弹都被迅速打压，显示空头控盘能力强。4. K线架构：找到L2做空架构，两个反弹高点分别在$5.75和$5.77附近，形成有效阻力。信号K线为大阳线后接长上影阴线，质量较强。5. Price Action模式：15M图上存在Inside Bar（Coiling=2, Grade=A），但未突破，显示市场处于整理状态，等待方向选择。6. 形态逻辑验证：虽然L2架构在下1/3区域，但结合趋势强度和1H/4H的下降结构，此反弹仅为短期修正，非反转信号。成交量在反弹高点处略有放大，但未能持续，显示买方力量不足。K线质量方面，第二根反弹高点为大阳线，但次日即被长上影阴线压制，显示空头反击成功。Context方面，此L2架构是下降趋势中的回调反弹，属于旗形结构，顺势做空逻辑",
+  "decision": {
+    "action": "short",
+    "entry_price": 5.73,
+    "stop_loss": 5.77,
+    "take_profit": 5.68,
+    "position_size": 0.05,
+    "leverage": 20,
+    "confidence": 0.85,
+    "strategy_used": "short_term",
+    "trading_strategy": "short_term",
+    "expected_duration": "2h",
+    "reasoning": "1. 市场周期：当前是宽幅通道，因为观察到15M图上有明显的回调幅度，持续约5-10根K线，呈阶梯状回落，且没有形成稳定区间。2. 始终方向：市场是Always In Short，证据是1H和4H图均显示连续阴线，每根阴线收盘在低位，且多次反弹失败，形成下降楔形结构。3. 趋势强度：判断为强，因为K线实体较大，回调浅尝辄止，每次反弹都被迅速打压，显示空头控盘能力强。4. K线架构：找到L2做空架构，两个反弹高点分别在$5.75和$5.77附近，形成有效阻力。信号K线为大阳线后接长上影阴线，质量较强。5. Price Action模式：15M图上存在Inside Bar（Coiling=2, Grade=A），但未突破，显示市场处于整理状态，等待方向选择。6. 形态逻辑验证：虽然L2架构在下1/3区域，但结合趋势强度和1H/4H的下降结构，此反弹仅为短期修正，非反转信号。成交量在反弹高点处略有放大，但未能持续，显示买方力量不足。K线质量方面，第二根反弹高点为大阳线，但次日即被长上影阴线压制，显示空头反击成功。Context方面，此L2架构是下降趋势中的回调反弹，属于旗形结构，顺势做空逻辑"
+  },
+  "market_context": {
+    "symbol_price": 5.73,
+    "symbol_change_24h": -0.022400000000000003
+  }
+}
